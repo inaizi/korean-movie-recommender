@@ -1,0 +1,382 @@
+
+> movie-rec-ko@1.0.0 test:coverage
+> c8 --all --include="src/recommender/**" --include="src/store/**" --reporter=text --reporter=html --check-coverage --lines=80 --statements=80 --functions=80 --branches=80 node scripts/test.cjs
+
+TAP version 13
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: no app routes mount before SQLite hydration, then new users only get onboarding
+ok 1 - startup: no app routes mount before SQLite hydration, then new users only get onboarding
+  ---
+  duration_ms: 123.65025
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: persisted completion exposes home and movie deep links without resetting user navigation
+ok 2 - startup: persisted completion exposes home and movie deep links without resetting user navigation
+  ---
+  duration_ms: 78.671959
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: failed hydration has Korean feedback and retry recovers without opening home
+ok 3 - startup: failed hydration has Korean feedback and retry recovers without opening home
+  ---
+  duration_ms: 58.691958
+  type: 'test'
+  ...
+# Subtest: startup: clearing a completed profile immediately revokes app routes
+ok 4 - startup: clearing a completed profile immediately revokes app routes
+  ---
+  duration_ms: 40.834792
+  type: 'test'
+  ...
+# Subtest: bundled illustration extensions match actual encoded format accepted by Android AAPT
+ok 5 - bundled illustration extensions match actual encoded format accepted by Android AAPT
+  ---
+  duration_ms: 7.758541
+  type: 'test'
+  ...
+# Subtest: cold start contribution bars exclude scorers with zero weights
+ok 6 - cold start contribution bars exclude scorers with zero weights
+  ---
+  duration_ms: 0.925375
+  type: 'test'
+  ...
+# Subtest: contribution shares sum to one and their leader agrees with weighted attribution
+ok 7 - contribution shares sum to one and their leader agrees with weighted attribution
+  ---
+  duration_ms: 0.168042
+  type: 'test'
+  ...
+# (node:67147) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite initialization retries; CRUD transactions preserve state after restart
+ok 8 - SQLite initialization retries; CRUD transactions preserve state after restart
+  ---
+  duration_ms: 35.244459
+  type: 'test'
+  ...
+# Subtest: invalid writes and transaction failure never publish partial state; queue recovers
+ok 9 - invalid writes and transaction failure never publish partial state; queue recovers
+  ---
+  duration_ms: 1.152916
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home compatibility: recommendations work without Array.toSorted and preserve catalog order
+ok 10 - home compatibility: recommendations work without Array.toSorted and preserve catalog order
+  ---
+  duration_ms: 126.432584
+  type: 'test'
+  ...
+# Subtest: home diversity: all personalized shelves receive the saved MMR lambda
+ok 11 - home diversity: all personalized shelves receive the saved MMR lambda
+  ---
+  duration_ms: 47.624333
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home diversity: changing only persisted lambda updates mounted recommendations
+ok 12 - home diversity: changing only persisted lambda updates mounted recommendations
+  ---
+  duration_ms: 49.118125
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home diversity: no default recommendations flash while saved lambda is still loading
+ok 13 - home diversity: no default recommendations flash while saved lambda is still loading
+  ---
+  duration_ms: 33.595833
+  type: 'test'
+  ...
+# Subtest: home diversity integration: restore SQLite setting, update profile control, then restore it again
+ok 14 - home diversity integration: restore SQLite setting, update profile control, then restore it again
+  ---
+  duration_ms: 102.444958
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home poster card passes the measured poster bounds to detail navigation
+ok 15 - home poster card passes the measured poster bounds to detail navigation
+  ---
+  duration_ms: 241.285417
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: featured poster and detail button both use poster bounds; reduced motion skips measurement
+ok 16 - featured poster and detail button both use poster bounds; reduced motion skips measurement
+  ---
+  duration_ms: 96.650959
+  type: 'test'
+  ...
+# Subtest: poster route: measured coordinates survive route strings and reject invalid geometry
+ok 17 - poster route: measured coordinates survive route strings and reject invalid geometry
+  ---
+  duration_ms: 2.478792
+  type: 'test'
+  ...
+# Subtest: poster arrival: no visible first frame before offset measurement; use window-relative origin
+ok 18 - poster arrival: no visible first frame before offset measurement; use window-relative origin
+  ---
+  duration_ms: 0.211584
+  type: 'test'
+  ...
+# Subtest: poster arrival: reduced motion and missing origins show final layout immediately
+ok 19 - poster arrival: reduced motion and missing origins show final layout immediately
+  ---
+  duration_ms: 0.0695
+  type: 'test'
+  ...
+# Subtest: poster average color: decode BlurHash DC directly as a 24-bit sRGB color
+ok 20 - poster average color: decode BlurHash DC directly as a 24-bit sRGB color
+  ---
+  duration_ms: 0.218958
+  type: 'test'
+  ...
+# Subtest: poster average color: absent, malformed, truncated and overflowing hashes use the fallback
+ok 21 - poster average color: absent, malformed, truncated and overflowing hashes use the fallback
+  ---
+  duration_ms: 0.120708
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: demo profile: cancellation preserves every rating, saved movie, and blocked movie
+ok 22 - demo profile: cancellation preserves every rating, saved movie, and blocked movie
+  ---
+  duration_ms: 174.086209
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: demo profile: confirming a genre preset replaces only ratings and opens recommendations
+ok 23 - demo profile: confirming a genre preset replaces only ratings and opens recommendations
+  ---
+  duration_ms: 115.251458
+  type: 'test'
+  ...
+# Subtest: demo profile: new-user confirmation explicitly clears ratings while preserving saved and blocked movies
+ok 24 - demo profile: new-user confirmation explicitly clears ratings while preserving saved and blocked movies
+  ---
+  duration_ms: 67.190042
+  type: 'test'
+  ...
+# Subtest: weights: cold start, transition, and monotonically increasing content
+ok 25 - weights: cold start, transition, and monotonically increasing content
+  ---
+  duration_ms: 1.288958
+  type: 'test'
+  ...
+# Subtest: cold start: requested count and popularity reasons, including zero-score ties
+ok 26 - cold start: requested count and popularity reasons, including zero-score ties
+  ---
+  duration_ms: 0.785708
+  type: 'test'
+  ...
+# Subtest: CF: accumulate all rated-neighbor contributions without a denominator
+ok 27 - CF: accumulate all rated-neighbor contributions without a denominator
+  ---
+  duration_ms: 0.11175
+  type: 'test'
+  ...
+# Subtest: SVD: bias-centered fold-in uses the rated count and includes mean and bias
+ok 28 - SVD: bias-centered fold-in uses the rated count and includes mean and bias
+  ---
+  duration_ms: 0.080667
+  type: 'test'
+  ...
+# Subtest: Content: mean-centered profile, L2 normalization, signed affinity, and zero profile
+ok 29 - Content: mean-centered profile, L2 normalization, signed affinity, and zero profile
+  ---
+  duration_ms: 0.229625
+  type: 'test'
+  ...
+# Subtest: min-max: negative, constant, near-constant, and empty scores; preserve input
+ok 30 - min-max: negative, constant, near-constant, and empty scores; preserve input
+  ---
+  duration_ms: 0.081875
+  type: 'test'
+  ...
+# Subtest: exclusions: rated, blocked, explicit IDs, and genre filter apply before candidate selection
+ok 31 - exclusions: rated, blocked, explicit IDs, and genre filter apply before candidate selection
+  ---
+  duration_ms: 0.314792
+  type: 'test'
+  ...
+# Subtest: MMR: lower lambda reduces same-genre concentration with asymmetric neighbor rows
+ok 32 - MMR: lower lambda reduces same-genre concentration with asymmetric neighbor rows
+  ---
+  duration_ms: 0.16375
+  type: 'test'
+  ...
+# Subtest: attribution: dominant weighted scorer chooses CF title, SVD, or profile genre
+ok 33 - attribution: dominant weighted scorer chooses CF title, SVD, or profile genre
+  ---
+  duration_ms: 0.233667
+  type: 'test'
+  ...
+# Subtest: attribution: low ratings and unrelated high ratings cannot be described as liked evidence
+ok 34 - attribution: low ratings and unrelated high ratings cannot be described as liked evidence
+  ---
+  duration_ms: 35.067916
+  type: 'test'
+  ...
+# Subtest: immutability: profile, catalog buffers, and previous recommendations survive engine reuse
+ok 35 - immutability: profile, catalog buffers, and previous recommendations survive engine reuse
+  ---
+  duration_ms: 0.301875
+  type: 'test'
+  ...
+# Subtest: similarTo: preserves raw neighbor order and ignores padding and unknown IDs
+ok 36 - similarTo: preserves raw neighbor order and ignores padding and unknown IDs
+  ---
+  duration_ms: 0.106
+  type: 'test'
+  ...
+# Subtest: validation: rejects nonfinite ratings and invalid options; ignores unknown rated movies
+ok 37 - validation: rejects nonfinite ratings and invalid options; ignores unknown rated movies
+  ---
+  duration_ms: 0.44725
+  type: 'test'
+  ...
+# Subtest: MMR pool: configured capacity truncates after filtering; invalid capacity is rejected
+ok 38 - MMR pool: configured capacity truncates after filtering; invalid capacity is rejected
+  ---
+  duration_ms: 0.121417
+  type: 'test'
+  ...
+# Subtest: buffer reuse: repeated recommendations allocate no new Float32Array storage
+ok 39 - buffer reuse: repeated recommendations allocate no new Float32Array storage
+  ---
+  duration_ms: 0.107916
+  type: 'test'
+  ...
+# Subtest: real catalog: 800 movies, 50 ratings, 20 recommendations average below 30 ms
+ok 40 - real catalog: 800 movies, 50 ratings, 20 recommendations average below 30 ms
+  ---
+  duration_ms: 104.879209
+  type: 'test'
+  ...
+# recommend(): 4.585 ms average (20 runs, 50 ratings, 800 movies; limit 30 ms)
+# Subtest: search text: Korean syllables, decomposed Hangul, initials, and English match actual catalog
+ok 41 - search text: Korean syllables, decomposed Hangul, initials, and English match actual catalog
+  ---
+  duration_ms: 40.250791
+  type: 'test'
+  ...
+# Subtest: search filters: multiple genres form a union and clearing restores the whole catalog
+ok 42 - search filters: multiple genres form a union and clearing restores the whole catalog
+  ---
+  duration_ms: 0.578125
+  type: 'test'
+  ...
+# Subtest: search sorts: rating, release year, and personalized ranks preserve the shared catalog
+ok 43 - search sorts: rating, release year, and personalized ranks preserve the shared catalog
+  ---
+  duration_ms: 2.137542
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: search diversity: saved lambda changes recommended order without changing ratings
+ok 44 - search diversity: saved lambda changes recommended order without changing ratings
+  ---
+  duration_ms: 423.149958
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: search ranking: every eligible match gets a personalized rank beyond the 200-item pool
+ok 45 - search ranking: every eligible match gets a personalized rank beyond the 200-item pool
+  ---
+  duration_ms: 181.364833
+  type: 'test'
+  ...
+# Subtest: search diversity: settings failure offers a retry and never silently substitutes defaults
+ok 46 - search diversity: settings failure offers a retry and never silently substitutes defaults
+  ---
+  duration_ms: 183.394542
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: 1 rating(s) wait for confirmation and cancellation preserves collections
+ok 47 - rated removal: 1 rating(s) wait for confirmation and cancellation preserves collections
+  ---
+  duration_ms: 174.124584
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: 2 rating(s) wait for confirmation and cancellation preserves collections
+ok 48 - rated removal: 2 rating(s) wait for confirmation and cancellation preserves collections
+  ---
+  duration_ms: 98.498792
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: confirmed batch deletes ratings and keeps matching saved movies
+ok 49 - rated removal: confirmed batch deletes ratings and keeps matching saved movies
+  ---
+  duration_ms: 67.511083
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: dismissing confirmation releases the pending action for another attempt
+ok 50 - rated removal: dismissing confirmation releases the pending action for another attempt
+  ---
+  duration_ms: 60.104416
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: saved removal: removes the bookmark immediately and preserves the movie rating
+ok 51 - saved removal: removes the bookmark immediately and preserves the movie rating
+  ---
+  duration_ms: 53.025708
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated selection: cancelling batch deletion keeps the selected rows available
+ok 52 - rated selection: cancelling batch deletion keeps the selected rows available
+  ---
+  duration_ms: 72.954458
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: watch labels: saved uses matching visible, button, and long-press accessibility text
+ok 53 - watch labels: saved uses matching visible, button, and long-press accessibility text
+  ---
+  duration_ms: 51.999084
+  type: 'test'
+  ...
+# Subtest: watch labels: rated uses matching visible, button, and long-press accessibility text
+ok 54 - watch labels: rated uses matching visible, button, and long-press accessibility text
+  ---
+  duration_ms: 49.145292
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1161.635084
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   91.73 |     97.5 |   98.59 |   91.73 |
+ recommender       |   87.93 |    96.89 |    97.5 |   87.93 |
+  contributions.ts |     100 |      100 |     100 |     100 |
+  diversify.ts     |     100 |    97.14 |     100 |     100 | 50
+  explain.ts       |     100 |    93.33 |     100 |     100 | 61,71
+  index.ts         |     100 |      100 |     100 |     100 |
+  profile.ts       |     100 |    95.83 |     100 |     100 | 111
+  scorers.ts       |     100 |      100 |     100 |     100 |
+  types.ts         |       0 |        0 |       0 |       0 | 1-101
+  weights.ts       |     100 |      100 |     100 |     100 |
+ store             |   99.07 |    98.33 |     100 |   99.07 |
+  database.ts      |    98.5 |    97.26 |     100 |    98.5 | 91-92,113-114
+  userStore.ts     |     100 |      100 |     100 |     100 |
+-------------------|---------|----------|---------|---------|-------------------

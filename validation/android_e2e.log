@@ -1,0 +1,26 @@
+RUN onboarding
+PASS offline_first_launch: 飞行模式下本地海报、韩文字体和首次引导加载成功
+PASS onboarding_gestures: 右滑喜欢、左滑不喜欢、上滑四星评分均推进一张卡片
+PASS onboarding_completion: 完成15张卡片并保存14条评分，进入推荐首页
+RUN search
+PASS search_english: 英文 Toy 检索命中韩语 토이 스토리 4
+PASS detail_rate_save: 详情五星后改三星，收藏后操作变为取消收藏
+PASS watchlist_segments: 收藏与已评分分段均显示同一影片
+RUN empty_search
+PASS search_empty: 无匹配词显示韩语空状态与插图
+RUN profile
+PASS diversity_and_recompute: λ拖动提交0.50；原生三次重算耗时(ms)=[8.88, 8.56, 9.45]
+PASS sqlite_restart: 强制停止再冷启动后跳过引导，评分、收藏和λ=0.50均恢复
+RUN home
+PASS home_detail_feedback: 首页测量转场进入이창，一星+屏蔽后首页排除该电影
+PASS invalid_deep_link: 无效电影ID显示可关闭的韩语错误页，并能返回首页
+RUN removal
+PASS delete_ratings_and_saved: 删除评分取消时保留；确认后仅删评分；收藏需另行取消，空状态正确
+RUN demos
+PASS demo_스릴러 팬: 取消后留在原画像；确认后加载预置画像并返回首页
+PASS demo_로맨스 팬: 取消后留在原画像；确认后加载预置画像并返回首页
+PASS demo_신규 사용자: 取消后留在原画像；确认后加载预置画像并返回首页
+PASS cold_start_after_demo: 新用户预置清空评分后仍有离线推荐，评分列表显示空状态
+RUN reset
+PASS reset: 重置取消保持页面；确认后回首次引导，强制重启仍为首次引导
+PASS complete_suite: 最终签名APK从空数据开始完成全部八组原生离线验收

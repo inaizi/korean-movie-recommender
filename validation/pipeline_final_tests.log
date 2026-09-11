@@ -1,0 +1,32 @@
+test_catalog_rejects_missing_or_invalid_runtime_parameters (test_app_parity.AppParityTests.test_catalog_rejects_missing_or_invalid_runtime_parameters) ... ok
+test_cold_start_entry_matches_app_with_nondefault_parameters (test_app_parity.AppParityTests.test_cold_start_entry_matches_app_with_nondefault_parameters) ... ok
+test_nondefault_exported_parameters_match_python (test_app_parity.AppParityTests.test_nondefault_exported_parameters_match_python) ... ok
+test_real_catalog_recommendations_match_python (test_app_parity.AppParityTests.test_real_catalog_recommendations_match_python) ... ok
+test_corrupt_poster_is_rejected (test_cached_data.CachedDataTests.test_corrupt_poster_is_rejected) ... ok
+test_insufficient_catalog_is_rejected (test_cached_data.CachedDataTests.test_insufficient_catalog_is_rejected) ... ok
+test_reuses_valid_catalog_and_removes_unused_posters (test_cached_data.CachedDataTests.test_reuses_valid_catalog_and_removes_unused_posters) ... ok
+test_empty_catalog_and_zero_limit_return_empty (test_evaluation.CandidateSelectionTests.test_empty_catalog_and_zero_limit_return_empty) ... ok
+test_history_is_excluded_before_mmr_when_pool_is_larger_than_catalog (test_evaluation.CandidateSelectionTests.test_history_is_excluded_before_mmr_when_pool_is_larger_than_catalog) ... ok
+test_no_eligible_candidates_returns_empty (test_evaluation.CandidateSelectionTests.test_no_eligible_candidates_returns_empty) ... ok
+test_ties_follow_catalog_order_like_the_app (test_evaluation.CandidateSelectionTests.test_ties_follow_catalog_order_like_the_app) ... ok
+test_all_empty_recommendations_have_zero_metrics (test_evaluation.EmptyRecommendationTests.test_all_empty_recommendations_have_zero_metrics) ... ok
+test_empty_user_counts_as_zero_accuracy (test_evaluation.EmptyRecommendationTests.test_empty_user_counts_as_zero_accuracy) ... ok
+test_metrics_match_a_hand_calculated_ranking (test_evaluation.EmptyRecommendationTests.test_metrics_match_a_hand_calculated_ranking) ... ok
+test_no_ground_truth_users_is_an_invalid_evaluation (test_evaluation.EmptyRecommendationTests.test_no_ground_truth_users_is_an_invalid_evaluation) ... ok
+test_popularity_floor_handles_unseen_items (test_evaluation.EmptyRecommendationTests.test_popularity_floor_handles_unseen_items) ... ok
+test_changed_catalog_requires_retraining (test_training_cache.TrainingCacheTests.test_changed_catalog_requires_retraining) ... ok
+test_changed_genre_dimension_order_requires_retraining (test_training_cache.TrainingCacheTests.test_changed_genre_dimension_order_requires_retraining) ... ok
+test_changed_model_or_train_artifact_is_rejected (test_training_cache.TrainingCacheTests.test_changed_model_or_train_artifact_is_rejected) ... ok
+test_changed_ratings_require_retraining (test_training_cache.TrainingCacheTests.test_changed_ratings_require_retraining) ... ok
+test_changed_training_configuration_requires_retraining (test_training_cache.TrainingCacheTests.test_changed_training_configuration_requires_retraining) ... ok
+test_corrupt_split_is_rebuilt_from_verified_training_sources (test_training_cache.TrainingCacheTests.test_corrupt_split_is_rebuilt_from_verified_training_sources) ... ok
+test_export_validates_training_configuration_before_loading_models (test_training_cache.TrainingCacheTests.test_export_validates_training_configuration_before_loading_models) ... ok
+test_legacy_cache_without_training_manifest_is_rejected (test_training_cache.TrainingCacheTests.test_legacy_cache_without_training_manifest_is_rejected) ... ok
+test_matching_cache_preserves_training_and_test_users (test_training_cache.TrainingCacheTests.test_matching_cache_preserves_training_and_test_users) ... ok
+test_runtime_parameters_do_not_invalidate_fitted_models (test_training_cache.TrainingCacheTests.test_runtime_parameters_do_not_invalidate_fitted_models) ... ok
+test_sampling_changes_rebuild_targets_without_replacing_training (test_training_cache.TrainingCacheTests.test_sampling_changes_rebuild_targets_without_replacing_training) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.797s
+
+OK

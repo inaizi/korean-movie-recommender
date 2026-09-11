@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "offline_first_launch",
+      "passed": true,
+      "detail": "飞行模式下本地海报、韩文字体和首次引导加载成功"
+    },
+    {
+      "name": "onboarding_gestures",
+      "passed": true,
+      "detail": "右滑喜欢、左滑不喜欢、上滑四星评分均推进一张卡片"
+    },
+    {
+      "name": "onboarding_completion",
+      "passed": true,
+      "detail": "完成15张卡片并保存14条评分，进入推荐首页"
+    },
+    {
+      "name": "search_english",
+      "passed": true,
+      "detail": "英文 Toy 检索命中韩语 토이 스토리 4"
+    },
+    {
+      "name": "detail_rate_save",
+      "passed": true,
+      "detail": "详情五星后改三星，收藏后操作变为取消收藏"
+    },
+    {
+      "name": "watchlist_segments",
+      "passed": true,
+      "detail": "收藏与已评分分段均显示同一影片"
+    },
+    {
+      "name": "search_empty",
+      "passed": true,
+      "detail": "无匹配词显示韩语空状态与插图"
+    },
+    {
+      "name": "diversity_and_recompute",
+      "passed": true,
+      "detail": "λ拖动提交0.50；原生三次重算耗时(ms)=[8.88, 8.56, 9.45]"
+    },
+    {
+      "name": "sqlite_restart",
+      "passed": true,
+      "detail": "强制停止再冷启动后跳过引导，评分、收藏和λ=0.50均恢复"
+    },
+    {
+      "name": "home_detail_feedback",
+      "passed": true,
+      "detail": "首页测量转场进入이창，一星+屏蔽后首页排除该电影"
+    },
+    {
+      "name": "invalid_deep_link",
+      "passed": true,
+      "detail": "无效电影ID显示可关闭的韩语错误页，并能返回首页"
+    },
+    {
+      "name": "delete_ratings_and_saved",
+      "passed": true,
+      "detail": "删除评分取消时保留；确认后仅删评分；收藏需另行取消，空状态正确"
+    },
+    {
+      "name": "demo_스릴러 팬",
+      "passed": true,
+      "detail": "取消后留在原画像；确认后加载预置画像并返回首页"
+    },
+    {
+      "name": "demo_로맨스 팬",
+      "passed": true,
+      "detail": "取消后留在原画像；确认后加载预置画像并返回首页"
+    },
+    {
+      "name": "demo_신규 사용자",
+      "passed": true,
+      "detail": "取消后留在原画像；确认后加载预置画像并返回首页"
+    },
+    {
+      "name": "cold_start_after_demo",
+      "passed": true,
+      "detail": "新用户预置清空评分后仍有离线推荐，评分列表显示空状态"
+    },
+    {
+      "name": "reset",
+      "passed": true,
+      "detail": "重置取消保持页面；确认后回首次引导，强制重启仍为首次引导"
+    },
+    {
+      "name": "complete_suite",
+      "passed": true,
+      "detail": "最终签名APK从空数据开始完成全部八组原生离线验收"
+    }
+  ],
+  "device": "Pixel 6 emulator / Android 15 / arm64-v8a",
+  "apk_sha256": "2098b38389e82377e7c1ba08ac593bb9a452a6f20895fc5fb3799cc808c19e70",
+  "updated_at": "2026-09-11T15:17:24.318646+00:00"
+}

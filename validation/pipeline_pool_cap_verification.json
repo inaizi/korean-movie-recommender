@@ -1,0 +1,10 @@
+{
+  "default_pool": 200,
+  "maximum_main_k": 50,
+  "cold_start_and_sweep_k": 10,
+  "default_pool_always_unchanged": true,
+  "main_32_lists_identical": true,
+  "cold_start_28_rows_identical": true,
+  "lambda_sweep_7_rows_identical": true,
+  "all_10_artifact_hashes_identical": true
+}

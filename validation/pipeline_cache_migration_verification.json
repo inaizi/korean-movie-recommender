@@ -1,0 +1,45 @@
+{
+  "exit_code": 0,
+  "model_arrays_identical": true,
+  "csv_identical": true,
+  "before": {
+    "models": {
+      "item_ids": "41ff7a6053098120a355568fdfb554e94fc646c1e5cf01ffdcb2a6e7dedd0db4",
+      "cf_neighbor_ids": "b11ae94e132415bc9642a043b9249a9e27f61892e4fcb641b19cfbc1c4e1fd8d",
+      "cf_neighbor_sims": "e10aeb97bdc69cdd606c10f8c7c29b16d42db22866f5bfd4b9dc6605fd62d70f",
+      "svd_item_factors": "99c80ba337a3d04be3eb01c490af97a9a749baa42043ff54de4bd434c2a85add",
+      "svd_item_bias": "3f7a17cf211417ac1c73d92ffc6d94a2f3dfeb119fcc480d1dd8734e492646bd",
+      "svd_global_mean": "0c6d6c1bec57b3d78e32a4e8c421d7f5cae196cbc6897de58cebbef17cab6dc7",
+      "popularity_scores": "75493b943a710f01ab5ae9650b4041b717d30fd7df6b431ab2f7b685e4ce1105",
+      "popularity_counts": "4b97e74d567bd996924643e9a063bd8c2dedf939d0fc2c2b7d23b0c41de0e536",
+      "popularity_global_mean": "0c6d6c1bec57b3d78e32a4e8c421d7f5cae196cbc6897de58cebbef17cab6dc7",
+      "popularity_prior": "f1d4ac7d7ed9daf2d703c038025e9b77e76aa7ea5c339e03318e2315b38a3d4d",
+      "content_vectors": "4f02f78701d83d5a60bdc86473b27985f852c49ecc58b213382e93da03ff7a51"
+    },
+    "results": {
+      "cold_start.csv": "5da182c5114d6c3589bd6e8b5497774fdf9e35c9f557cf467c8310b65e70e542",
+      "evaluation.csv": "2cd972d4376464b43cb9fa2854337fd8ec94be2602fe56513833290832d08eec",
+      "lambda_sweep.csv": "8c9f05f870a296d20cb8c0db3579beeaac8c49d48714a808ceac54d0de8b86f1"
+    }
+  },
+  "after": {
+    "models": {
+      "item_ids": "41ff7a6053098120a355568fdfb554e94fc646c1e5cf01ffdcb2a6e7dedd0db4",
+      "cf_neighbor_ids": "b11ae94e132415bc9642a043b9249a9e27f61892e4fcb641b19cfbc1c4e1fd8d",
+      "cf_neighbor_sims": "e10aeb97bdc69cdd606c10f8c7c29b16d42db22866f5bfd4b9dc6605fd62d70f",
+      "svd_item_factors": "99c80ba337a3d04be3eb01c490af97a9a749baa42043ff54de4bd434c2a85add",
+      "svd_item_bias": "3f7a17cf211417ac1c73d92ffc6d94a2f3dfeb119fcc480d1dd8734e492646bd",
+      "svd_global_mean": "0c6d6c1bec57b3d78e32a4e8c421d7f5cae196cbc6897de58cebbef17cab6dc7",
+      "popularity_scores": "75493b943a710f01ab5ae9650b4041b717d30fd7df6b431ab2f7b685e4ce1105",
+      "popularity_counts": "4b97e74d567bd996924643e9a063bd8c2dedf939d0fc2c2b7d23b0c41de0e536",
+      "popularity_global_mean": "0c6d6c1bec57b3d78e32a4e8c421d7f5cae196cbc6897de58cebbef17cab6dc7",
+      "popularity_prior": "f1d4ac7d7ed9daf2d703c038025e9b77e76aa7ea5c339e03318e2315b38a3d4d",
+      "content_vectors": "4f02f78701d83d5a60bdc86473b27985f852c49ecc58b213382e93da03ff7a51"
+    },
+    "results": {
+      "cold_start.csv": "5da182c5114d6c3589bd6e8b5497774fdf9e35c9f557cf467c8310b65e70e542",
+      "evaluation.csv": "2cd972d4376464b43cb9fa2854337fd8ec94be2602fe56513833290832d08eec",
+      "lambda_sweep.csv": "8c9f05f870a296d20cb8c0db3579beeaac8c49d48714a808ceac54d0de8b86f1"
+    }
+  }
+}

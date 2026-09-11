@@ -1,0 +1,128 @@
+# config.yaml
+# 韩语电影推荐 App —— 离线数据管线与模型训练配置
+# 所有算法超参集中在本文件，代码中不出现魔法数字。
+
+paths:
+  movielens_dir: "../data/ml-32m"
+  movielens_url: "https://files.grouplens.org/datasets/movielens/ml-32m.zip"
+
+  cache_dir: "cache"
+  results_dir: "results"
+  figures_dir: "figures"
+  logs_dir: "logs"
+  app_assets_dir: "../movie-rec-app/assets/data"
+  app_posters_dir: "../movie-rec-app/assets/posters"
+  app_poster_map: "../movie-rec-app/src/data/posterMap.ts"
+
+# files.grouplens.org 的 TLS 证书于 2026-08-28 过期（签发方 InCommon ECC Server CA 2 /
+# University of Minnesota）。下载改为：握手后比对叶证书 SHA-256 指纹，落盘后比对 MD5。
+# 两个值均取自 2026-09-10 的实际观测与 GroupLens 发布的 ml-32m.zip.md5。
+download_integrity:
+  host: "files.grouplens.org"
+  cert_sha256: "964d10cca0e47c190e5fd2e9159330750767b584feeacac67cbe925a91447555"
+  archive_md5: "d472be332d4daa821edc399621853b57"
+  archive_bytes: 238950008
+
+# ---------------------------------------------------------------- 选片
+selection:
+  candidate_pool_size: 5000      # 候选池：按评分数降序取前 N 部（第 5000 名仍有 785 条评分）
+  min_rating_count: 500          # 候选池准入门槛：评分数下限
+  target_movie_count: 800        # 目标入选数量
+  fallback_movie_count: 500      # 韩语覆盖率不足时的降级目标
+
+# ---------------------------------------------------------------- 元数据抓取
+fetch:
+  user_agent: "KoreanMovieRecPipeline/1.0 (academic coursework project; contact: brise322@gmail.com)"
+  wikidata_endpoint: "https://query.wikidata.org/sparql"
+  wikidata_batch_size: 100       # 每条 SPARQL 携带的 IMDb ID 数
+  wikidata_max_concurrency: 2    # WDQS 对并发敏感，保持低位
+  kowiki_endpoint: "https://ko.wikipedia.org/w/api.php"
+  kowiki_batch_size: 20          # MediaWiki titles 参数上限 50，取 20 留余量
+  kowiki_max_concurrency: 4
+  poster_max_concurrency: 1      # upload.wikimedia.org 对匿名批量下载限流严格
+  poster_request_delay_s: 0.5    # 相邻两次海报请求的最小间隔
+  poster_thumb_width: 500        # pithumbsize
+  poster_jpeg_quality: 88
+  poster_min_width: 240          # 低于此宽度的图不作海报用
+  poster_aspect_min: 0.48        # 宽/高下限（397x800 这类竖长海报 ar≈0.50）
+  poster_aspect_max: 0.82        # 宽/高上限，排除剧照等横图（2:3 海报约 0.67）
+  blurhash_components: [3, 4]    # x, y —— 海报为 2:3 竖版
+  overview_sentences: 4          # exsentences
+  min_overview_chars: 40         # 简介短于此值视为不完整
+  max_directors: 2
+  max_cast: 5
+  request_timeout_s: 60
+  max_retries: 6
+  retry_backoff_base_s: 2.0
+  tmdb_token: ""                 # 留空则走维基链路；填入则切换到 TMDB ko-KR 链路
+
+# ---------------------------------------------------------------- 类型映射
+# MovieLens 的 18 个类型 → 韩语。IMAX 与 "(no genres listed)" 不计入类型向量。
+genres:
+  Action: "액션"
+  Adventure: "어드벤처"
+  Animation: "애니메이션"
+  Children: "가족"
+  Comedy: "코미디"
+  Crime: "범죄"
+  Documentary: "다큐멘터리"
+  Drama: "드라마"
+  Fantasy: "판타지"
+  Film-Noir: "느와르"
+  Horror: "공포"
+  Musical: "뮤지컬"
+  Mystery: "미스터리"
+  Romance: "로맨스"
+  Sci-Fi: "SF"
+  Thriller: "스릴러"
+  War: "전쟁"
+  Western: "서부극"
+
+genres_excluded:
+  - "IMAX"
+  - "(no genres listed)"
+
+# ---------------------------------------------------------------- 特征
+content_vector:
+  genre_dims: 18                 # 与 genres 条目数一致
+  decade_dims: 8                 # 1950 年前 / 50s / 60s / 70s / 80s / 90s / 00s / 10s 之后
+  people_dims: 20                # 高频导演与演员的命中位
+  text_dims: 18                  # 韩语简介 TF-IDF 降维后维度
+  decade_min_year: 1950
+  tfidf_char_ngram: [2, 3]       # 字符级 n-gram 范围
+  tfidf_max_features: 20000
+
+# ---------------------------------------------------------------- 模型
+item_cf:
+  implicit_threshold: 4.0        # 评分 >= 该值视为正反馈
+  top_k_neighbors: 50
+  cf_neutral_rating: 3.5         # CF 打分的中性点，取 implicit_threshold 下方半档
+  min_cooccurrence: 5            # 共现次数下限，低于此值的物品对相似度记 0
+
+svd:
+  n_factors: 32
+  random_state: 42
+  bias_shrinkage: 25   # 物品偏置收缩强度
+
+popularity:
+  # 贝叶斯平均分：(v / (v + m)) * R + (m / (v + m)) * C
+  # m 取候选池评分数的中位数，C 取全局平均分，均在运行时从数据统计得到
+  prior_strength_quantile: 0.5
+
+# ---------------------------------------------------------------- 在线推荐（导出给 App 的默认参数）
+recommender:
+  weight_transition_n: 20        # 动态权重过渡点
+  mmr_lambda: 0.75
+  mmr_pool_size: 200     # 送入 MMR 重排的候选数
+  mmr_lambda_sweep: [0.50, 0.60, 0.70, 0.75, 0.85, 0.95, 1.00]  # λ=1.0 等价于不重排
+  top_n: 20
+
+# ---------------------------------------------------------------- 评估
+evaluation:
+  test_ratio: 0.2                # 每用户按时间戳切出最后 20% 作测试集
+  k_values: [5, 10, 20, 50]
+  primary_k: 10
+  min_test_interactions: 5       # 测试集交互数不足的用户不参与评估
+  max_eval_users: 20000          # 评估用户抽样上限
+  cold_start_history_sizes: [0, 1, 3, 5, 10, 20, 50]   # 冷启动评估的可见历史长度
+  random_state: 42

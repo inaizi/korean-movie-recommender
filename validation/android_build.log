@@ -1,0 +1,1292 @@
+
+> movie-rec-ko@1.0.0 build:apk
+> bash scripts/build-apk.sh
+
+
+> movie-rec-ko@1.0.0 typecheck
+> tsc --noEmit
+
+
+> movie-rec-ko@1.0.0 test
+> node scripts/test.cjs
+
+TAP version 13
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: no app routes mount before SQLite hydration, then new users only get onboarding
+ok 1 - startup: no app routes mount before SQLite hydration, then new users only get onboarding
+  ---
+  duration_ms: 105.201541
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: persisted completion exposes home and movie deep links without resetting user navigation
+ok 2 - startup: persisted completion exposes home and movie deep links without resetting user navigation
+  ---
+  duration_ms: 76.705167
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: startup: failed hydration has Korean feedback and retry recovers without opening home
+ok 3 - startup: failed hydration has Korean feedback and retry recovers without opening home
+  ---
+  duration_ms: 58.091792
+  type: 'test'
+  ...
+# Subtest: startup: clearing a completed profile immediately revokes app routes
+ok 4 - startup: clearing a completed profile immediately revokes app routes
+  ---
+  duration_ms: 38.593458
+  type: 'test'
+  ...
+# Subtest: bundled illustration extensions match actual encoded format accepted by Android AAPT
+ok 5 - bundled illustration extensions match actual encoded format accepted by Android AAPT
+  ---
+  duration_ms: 14.433458
+  type: 'test'
+  ...
+# Subtest: cold start contribution bars exclude scorers with zero weights
+ok 6 - cold start contribution bars exclude scorers with zero weights
+  ---
+  duration_ms: 1.12825
+  type: 'test'
+  ...
+# Subtest: contribution shares sum to one and their leader agrees with weighted attribution
+ok 7 - contribution shares sum to one and their leader agrees with weighted attribution
+  ---
+  duration_ms: 0.190875
+  type: 'test'
+  ...
+# (node:14289) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite initialization retries; CRUD transactions preserve state after restart
+ok 8 - SQLite initialization retries; CRUD transactions preserve state after restart
+  ---
+  duration_ms: 32.321166
+  type: 'test'
+  ...
+# Subtest: invalid writes and transaction failure never publish partial state; queue recovers
+ok 9 - invalid writes and transaction failure never publish partial state; queue recovers
+  ---
+  duration_ms: 1.095875
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home compatibility: recommendations work without Array.toSorted and preserve catalog order
+ok 10 - home compatibility: recommendations work without Array.toSorted and preserve catalog order
+  ---
+  duration_ms: 121.665958
+  type: 'test'
+  ...
+# Subtest: home diversity: all personalized shelves receive the saved MMR lambda
+ok 11 - home diversity: all personalized shelves receive the saved MMR lambda
+  ---
+  duration_ms: 17.293209
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home diversity: changing only persisted lambda updates mounted recommendations
+ok 12 - home diversity: changing only persisted lambda updates mounted recommendations
+  ---
+  duration_ms: 25.917875
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home diversity: no default recommendations flash while saved lambda is still loading
+ok 13 - home diversity: no default recommendations flash while saved lambda is still loading
+  ---
+  duration_ms: 16.41775
+  type: 'test'
+  ...
+# Subtest: home diversity integration: restore SQLite setting, update profile control, then restore it again
+ok 14 - home diversity integration: restore SQLite setting, update profile control, then restore it again
+  ---
+  duration_ms: 63.554625
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: home poster card passes the measured poster bounds to detail navigation
+ok 15 - home poster card passes the measured poster bounds to detail navigation
+  ---
+  duration_ms: 222.581209
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: featured poster and detail button both use poster bounds; reduced motion skips measurement
+ok 16 - featured poster and detail button both use poster bounds; reduced motion skips measurement
+  ---
+  duration_ms: 65.837334
+  type: 'test'
+  ...
+# Subtest: poster route: measured coordinates survive route strings and reject invalid geometry
+ok 17 - poster route: measured coordinates survive route strings and reject invalid geometry
+  ---
+  duration_ms: 2.443875
+  type: 'test'
+  ...
+# Subtest: poster arrival: no visible first frame before offset measurement; use window-relative origin
+ok 18 - poster arrival: no visible first frame before offset measurement; use window-relative origin
+  ---
+  duration_ms: 0.176792
+  type: 'test'
+  ...
+# Subtest: poster arrival: reduced motion and missing origins show final layout immediately
+ok 19 - poster arrival: reduced motion and missing origins show final layout immediately
+  ---
+  duration_ms: 0.126334
+  type: 'test'
+  ...
+# Subtest: poster average color: decode BlurHash DC directly as a 24-bit sRGB color
+ok 20 - poster average color: decode BlurHash DC directly as a 24-bit sRGB color
+  ---
+  duration_ms: 0.291875
+  type: 'test'
+  ...
+# Subtest: poster average color: absent, malformed, truncated and overflowing hashes use the fallback
+ok 21 - poster average color: absent, malformed, truncated and overflowing hashes use the fallback
+  ---
+  duration_ms: 0.183292
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: demo profile: cancellation preserves every rating, saved movie, and blocked movie
+ok 22 - demo profile: cancellation preserves every rating, saved movie, and blocked movie
+  ---
+  duration_ms: 165.920917
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: demo profile: confirming a genre preset replaces only ratings and opens recommendations
+ok 23 - demo profile: confirming a genre preset replaces only ratings and opens recommendations
+  ---
+  duration_ms: 70.274625
+  type: 'test'
+  ...
+# Subtest: demo profile: new-user confirmation explicitly clears ratings while preserving saved and blocked movies
+ok 24 - demo profile: new-user confirmation explicitly clears ratings while preserving saved and blocked movies
+  ---
+  duration_ms: 42.197167
+  type: 'test'
+  ...
+# Subtest: weights: cold start, transition, and monotonically increasing content
+ok 25 - weights: cold start, transition, and monotonically increasing content
+  ---
+  duration_ms: 1.410209
+  type: 'test'
+  ...
+# Subtest: cold start: requested count and popularity reasons, including zero-score ties
+ok 26 - cold start: requested count and popularity reasons, including zero-score ties
+  ---
+  duration_ms: 0.847916
+  type: 'test'
+  ...
+# Subtest: CF: accumulate all rated-neighbor contributions without a denominator
+ok 27 - CF: accumulate all rated-neighbor contributions without a denominator
+  ---
+  duration_ms: 0.2195
+  type: 'test'
+  ...
+# Subtest: SVD: bias-centered fold-in uses the rated count and includes mean and bias
+ok 28 - SVD: bias-centered fold-in uses the rated count and includes mean and bias
+  ---
+  duration_ms: 0.107
+  type: 'test'
+  ...
+# Subtest: Content: mean-centered profile, L2 normalization, signed affinity, and zero profile
+ok 29 - Content: mean-centered profile, L2 normalization, signed affinity, and zero profile
+  ---
+  duration_ms: 0.28775
+  type: 'test'
+  ...
+# Subtest: min-max: negative, constant, near-constant, and empty scores; preserve input
+ok 30 - min-max: negative, constant, near-constant, and empty scores; preserve input
+  ---
+  duration_ms: 0.155584
+  type: 'test'
+  ...
+# Subtest: exclusions: rated, blocked, explicit IDs, and genre filter apply before candidate selection
+ok 31 - exclusions: rated, blocked, explicit IDs, and genre filter apply before candidate selection
+  ---
+  duration_ms: 0.404125
+  type: 'test'
+  ...
+# Subtest: MMR: lower lambda reduces same-genre concentration with asymmetric neighbor rows
+ok 32 - MMR: lower lambda reduces same-genre concentration with asymmetric neighbor rows
+  ---
+  duration_ms: 0.271584
+  type: 'test'
+  ...
+# Subtest: attribution: dominant weighted scorer chooses CF title, SVD, or profile genre
+ok 33 - attribution: dominant weighted scorer chooses CF title, SVD, or profile genre
+  ---
+  duration_ms: 0.552
+  type: 'test'
+  ...
+# Subtest: attribution: low ratings and unrelated high ratings cannot be described as liked evidence
+ok 34 - attribution: low ratings and unrelated high ratings cannot be described as liked evidence
+  ---
+  duration_ms: 70.813042
+  type: 'test'
+  ...
+# Subtest: immutability: profile, catalog buffers, and previous recommendations survive engine reuse
+ok 35 - immutability: profile, catalog buffers, and previous recommendations survive engine reuse
+  ---
+  duration_ms: 1.404875
+  type: 'test'
+  ...
+# Subtest: similarTo: preserves raw neighbor order and ignores padding and unknown IDs
+ok 36 - similarTo: preserves raw neighbor order and ignores padding and unknown IDs
+  ---
+  duration_ms: 0.12
+  type: 'test'
+  ...
+# Subtest: validation: rejects nonfinite ratings and invalid options; ignores unknown rated movies
+ok 37 - validation: rejects nonfinite ratings and invalid options; ignores unknown rated movies
+  ---
+  duration_ms: 0.462708
+  type: 'test'
+  ...
+# Subtest: MMR pool: configured capacity truncates after filtering; invalid capacity is rejected
+ok 38 - MMR pool: configured capacity truncates after filtering; invalid capacity is rejected
+  ---
+  duration_ms: 0.117917
+  type: 'test'
+  ...
+# Subtest: buffer reuse: repeated recommendations allocate no new Float32Array storage
+ok 39 - buffer reuse: repeated recommendations allocate no new Float32Array storage
+  ---
+  duration_ms: 0.07925
+  type: 'test'
+  ...
+# Subtest: real catalog: 800 movies, 50 ratings, 20 recommendations average below 30 ms
+ok 40 - real catalog: 800 movies, 50 ratings, 20 recommendations average below 30 ms
+  ---
+  duration_ms: 47.5095
+  type: 'test'
+  ...
+# recommend(): 1.846 ms average (20 runs, 50 ratings, 800 movies; limit 30 ms)
+# Subtest: search text: Korean syllables, decomposed Hangul, initials, and English match actual catalog
+ok 41 - search text: Korean syllables, decomposed Hangul, initials, and English match actual catalog
+  ---
+  duration_ms: 42.336958
+  type: 'test'
+  ...
+# Subtest: search filters: multiple genres form a union and clearing restores the whole catalog
+ok 42 - search filters: multiple genres form a union and clearing restores the whole catalog
+  ---
+  duration_ms: 0.3765
+  type: 'test'
+  ...
+# Subtest: search sorts: rating, release year, and personalized ranks preserve the shared catalog
+ok 43 - search sorts: rating, release year, and personalized ranks preserve the shared catalog
+  ---
+  duration_ms: 1.608958
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: search diversity: saved lambda changes recommended order without changing ratings
+ok 44 - search diversity: saved lambda changes recommended order without changing ratings
+  ---
+  duration_ms: 254.747167
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: search ranking: every eligible match gets a personalized rank beyond the 200-item pool
+ok 45 - search ranking: every eligible match gets a personalized rank beyond the 200-item pool
+  ---
+  duration_ms: 55.148667
+  type: 'test'
+  ...
+# Subtest: search diversity: settings failure offers a retry and never silently substitutes defaults
+ok 46 - search diversity: settings failure offers a retry and never silently substitutes defaults
+  ---
+  duration_ms: 47.034709
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: 1 rating(s) wait for confirmation and cancellation preserves collections
+ok 47 - rated removal: 1 rating(s) wait for confirmation and cancellation preserves collections
+  ---
+  duration_ms: 151.023334
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: 2 rating(s) wait for confirmation and cancellation preserves collections
+ok 48 - rated removal: 2 rating(s) wait for confirmation and cancellation preserves collections
+  ---
+  duration_ms: 52.27
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: confirmed batch deletes ratings and keeps matching saved movies
+ok 49 - rated removal: confirmed batch deletes ratings and keeps matching saved movies
+  ---
+  duration_ms: 33.87575
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated removal: dismissing confirmation releases the pending action for another attempt
+ok 50 - rated removal: dismissing confirmation releases the pending action for another attempt
+  ---
+  duration_ms: 37.504958
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: saved removal: removes the bookmark immediately and preserves the movie rating
+ok 51 - saved removal: removes the bookmark immediately and preserves the movie rating
+  ---
+  duration_ms: 31.5335
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: rated selection: cancelling batch deletion keeps the selected rows available
+ok 52 - rated selection: cancelling batch deletion keeps the selected rows available
+  ---
+  duration_ms: 44.437375
+  type: 'test'
+  ...
+# react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+# Subtest: watch labels: saved uses matching visible, button, and long-press accessibility text
+ok 53 - watch labels: saved uses matching visible, button, and long-press accessibility text
+  ---
+  duration_ms: 25.600583
+  type: 'test'
+  ...
+# Subtest: watch labels: rated uses matching visible, button, and long-press accessibility text
+ok 54 - watch labels: rated uses matching visible, button, and long-press accessibility text
+  ---
+  duration_ms: 22.6375
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 735.416375
+- Clearing android
+✔ Cleared android code
+- Creating native directory (./android)
+✔ Created native directory
+- Updating package.json
+✔ Updated package.json | no changes
+- Running prebuild
+✔ Finished prebuild
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :app
+ ℹ️  [33mApplying gradle plugin[0m '[32mexpo-max-sdk-override-plugin[0m'
+  [expo-max-sdk-override-plugin] This plugin will find all permissions declared with `android:maxSdkVersion`. If there exists a declaration with the `android:maxSdkVersion` annotation and another one without, the plugin will remove the annotation from the final merged manifest. In order to see a log with the changes run a clean build of the app.
+
+> Configure project :
+[32m[ExpoRootProject][0m Using the following versions:
+  - buildTools:  [32m36.0.0[0m
+  - minSdk:      [32m24[0m
+  - compileSdk:  [32m36[0m
+  - targetSdk:   [32m36[0m
+  - ndk:         [32m27.1.12297006[0m
+  - kotlin:      [32m2.1.20[0m
+  - ksp:         [32m2.1.20-2.0.1[0m
+
+> Configure project :expo-modules-core
+Linking react-native-worklets native libs into expo-modules-core build tasks
+task ':react-native-worklets:mergeDebugNativeLibs'
+task ':react-native-worklets:mergeReleaseNativeLibs'
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-log-box[0m (57.0.4)
+  - [32mexpo-constants[0m (57.0.18)
+  - [32mexpo-modules-core[0m (57.0.18)
+  - [33m[📦][0m [32mexpo-dom-webview[0m (57.0.1)
+  - [33m[📦][0m [32mexpo-ui[0m (57.0.18)
+  - [33m[📦][0m [32mexpo-asset[0m (57.0.17)
+  - [33m[📦][0m [32mexpo-blur[0m (57.0.3)
+  - [33m[📦][0m [32mexpo-file-system[0m (57.0.7)
+  - [33m[📦][0m [32mexpo-font[0m (57.0.4)
+  - [33m[📦][0m [32mexpo-haptics[0m (57.0.3)
+  - [33m[📦][0m [32mexpo-image[0m (57.0.5)
+  - [33m[📦][0m [32mexpo-keep-awake[0m (57.0.2)
+  - [33m[📦][0m [32mexpo-linear-gradient[0m (57.0.2)
+  - [33m[📦][0m [32mexpo-linking[0m (57.0.10)
+  - [33m[📦][0m [32mexpo-router[0m (57.0.21)
+  - [33m[📦][0m [32mexpo-splash-screen[0m (57.0.9)
+  - [33m[📦][0m [32mexpo-sqlite[0m (57.0.3)
+  - [33m[📦][0m [32mexpo-status-bar[0m (57.0.1)
+  - [33m[📦][0m [32mexpo-system-ui[0m (57.0.4)
+
+
+> Task :expo-log-box:preBuild UP-TO-DATE
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :expo:generatePackagesList
+> Task :expo:preBuild
+> Task :react-native-masked-view_masked-view:preBuild UP-TO-DATE
+> Task :app:generateAutolinkingNewArchitectureFiles
+> Task :app:generateAutolinkingPackageList
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint
+> Task :react-native-reanimated:assertMinimalReactNativeVersionTask
+> Task :react-native-reanimated:assertWorkletsVersionTask
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript
+> Task :react-native-gesture-handler:generateCodegenSchemaFromJavaScript
+
+> Task :expo-constants:createExpoConfig
+The NODE_ENV environment variable is required but was not specified. Ensure the project is bundled with Expo CLI or NODE_ENV is set. Using only .env.local and .env
+
+> Task :expo-constants:preBuild
+> Task :react-native-reanimated:generateCodegenSchemaFromJavaScript
+> Task :react-native-gesture-handler:generateCodegenArtifactsFromSchema
+> Task :react-native-gesture-handler:preBuild
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema
+> Task :react-native-safe-area-context:preBuild
+> Task :react-native-worklets:assertMinimalReactNativeVersionTask
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript
+> Task :react-native-reanimated:generateCodegenArtifactsFromSchema
+> Task :react-native-svg:generateCodegenSchemaFromJavaScript
+> Task :react-native-worklets:generateCodegenSchemaFromJavaScript
+> Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs
+> Task :react-native-reanimated:preBuild
+> Task :react-native-reanimated:preReleaseBuild
+> Task :expo:preReleaseBuild
+> Task :expo:mergeReleaseJniLibFolders
+> Task :expo:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo:copyReleaseJniLibsProjectOnly
+> Task :expo-constants:preReleaseBuild
+> Task :expo-constants:mergeReleaseJniLibFolders
+> Task :expo-constants:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-constants:copyReleaseJniLibsProjectOnly
+> Task :expo-log-box:preReleaseBuild UP-TO-DATE
+> Task :expo-log-box:mergeReleaseJniLibFolders
+> Task :expo-log-box:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-log-box:copyReleaseJniLibsProjectOnly
+> Task :expo-modules-core:preReleaseBuild UP-TO-DATE
+> Task :expo-modules-core:mergeReleaseJniLibFolders
+> Task :react-native-gesture-handler:preReleaseBuild
+> Task :react-native-screens:generateCodegenArtifactsFromSchema
+> Task :react-native-gesture-handler:mergeReleaseJniLibFolders
+> Task :react-native-screens:preBuild
+> Task :react-native-masked-view_masked-view:preReleaseBuild UP-TO-DATE
+> Task :react-native-masked-view_masked-view:mergeReleaseJniLibFolders
+> Task :react-native-reanimated:mergeReleaseJniLibFolders
+> Task :react-native-safe-area-context:preReleaseBuild
+> Task :react-native-masked-view_masked-view:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-masked-view_masked-view:copyReleaseJniLibsProjectOnly
+> Task :react-native-screens:preReleaseBuild
+> Task :react-native-safe-area-context:mergeReleaseJniLibFolders
+> Task :react-native-safe-area-context:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectOnly
+> Task :react-native-gesture-handler:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-gesture-handler:generateReleaseBuildConfig
+> Task :react-native-gesture-handler:generateReleaseResValues
+> Task :react-native-gesture-handler:generateReleaseResources
+> Task :react-native-gesture-handler:packageReleaseResources
+> Task :react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-gesture-handler:parseReleaseLocalResources
+> Task :react-native-worklets:generateCodegenArtifactsFromSchema
+> Task :react-native-gesture-handler:generateReleaseRFile
+> Task :react-native-reanimated:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-reanimated:generateReleaseBuildConfig
+> Task :react-native-reanimated:generateReleaseResValues
+> Task :react-native-reanimated:generateReleaseResources
+> Task :react-native-reanimated:packageReleaseResources
+> Task :react-native-reanimated:parseReleaseLocalResources
+> Task :react-native-svg:generateCodegenArtifactsFromSchema
+> Task :react-native-svg:preBuild
+> Task :react-native-svg:preReleaseBuild
+> Task :react-native-reanimated:generateReleaseRFile
+> Task :react-native-svg:mergeReleaseJniLibFolders
+> Task :react-native-reanimated:javaPreCompileRelease
+> Task :react-native-svg:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-gesture-handler:javaPreCompileRelease
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-svg:copyReleaseJniLibsProjectOnly
+> Task :react-native-safe-area-context:generateReleaseBuildConfig
+> Task :react-native-svg:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:generateReleaseResValues
+> Task :react-native-svg:generateReleaseResValues
+> Task :react-native-safe-area-context:generateReleaseResources
+> Task :react-native-svg:generateReleaseResources
+> Task :react-native-worklets:prepareWorkletsHeadersForPrefabs
+> Task :react-native-worklets:preBuild
+> Task :app:preBuild
+> Task :app:preReleaseBuild
+> Task :react-native-worklets:preReleaseBuild
+> Task :react-native-safe-area-context:packageReleaseResources
+> Task :react-native-svg:packageReleaseResources
+> Task :app:mergeReleaseJniLibFolders
+> Task :react-native-svg:parseReleaseLocalResources
+> Task :react-native-svg:javaPreCompileRelease
+> Task :react-native-safe-area-context:parseReleaseLocalResources
+> Task :react-native-svg:generateReleaseRFile
+> Task :react-native-safe-area-context:generateReleaseRFile
+> Task :react-native-worklets:configureCMakeRelWithDebInfo[arm64-v8a]
+
+> Task :react-native-screens:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-screens/android/build/intermediates/cxx/RelWithDebInfo/r362p4lr/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-screens/android/build/intermediates/cxx/RelWithDebInfo/r362p4lr/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :react-native-screens:mergeReleaseJniLibFolders
+> Task :react-native-screens:mergeReleaseNativeLibs
+> Task :react-native-screens:copyReleaseJniLibsProjectOnly
+> Task :react-native-safe-area-context:javaPreCompileRelease
+> Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateReleaseBuildConfig
+> Task :react-native-screens:generateReleaseResValues
+> Task :react-native-screens:generateReleaseResources
+> Task :react-native-screens:packageReleaseResources
+> Task :react-native-screens:parseReleaseLocalResources
+> Task :react-native-screens:generateReleaseRFile
+
+> Task :react-native-safe-area-context:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaProviderManager.kt:39:19 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:9:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:50:54 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:59:23 'val uiImplementation: UIImplementation!' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:9:32 'class LayoutShadowNode : ReactShadowNodeImpl' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewShadowNode.kt:110:61 'class NativeViewHierarchyOptimizer : Any' is deprecated. This class is part of Legacy Architecture and will be removed in a future release.
+
+> Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+> Task :react-native-safe-area-context:mergeReleaseGeneratedProguardFiles
+> Task :react-native-safe-area-context:exportReleaseConsumerProguardFiles
+> Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:generateReleaseBuildConfig
+> Task :expo:generateReleaseResValues
+> Task :expo:generateReleaseResources
+> Task :expo:packageReleaseResources
+> Task :expo:parseReleaseLocalResources
+> Task :expo:generateReleaseRFile
+> Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-constants:generateReleaseBuildConfig
+> Task :expo-constants:generateReleaseResValues
+> Task :expo-constants:generateReleaseResources
+> Task :expo-constants:packageReleaseResources
+> Task :expo-constants:parseReleaseLocalResources
+> Task :react-native-screens:javaPreCompileRelease
+> Task :expo-constants:generateReleaseRFile
+> Task :expo-modules-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-modules-core:generateReleaseBuildConfig
+> Task :expo-modules-core:generateReleaseResValues
+> Task :expo-modules-core:generateReleaseResources
+> Task :expo-modules-core:packageReleaseResources
+> Task :expo-modules-core:parseReleaseLocalResources
+> Task :expo-modules-core:generateReleaseRFile
+> Task :expo-modules-core:javaPreCompileRelease
+> Task :expo-constants:javaPreCompileRelease
+> Task :expo-log-box:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-log-box:generateReleaseBuildConfig
+> Task :expo-log-box:generateReleaseResValues
+> Task :expo-log-box:generateReleaseResources
+> Task :expo-log-box:packageReleaseResources
+> Task :expo-log-box:parseReleaseLocalResources
+> Task :expo-log-box:generateReleaseRFile
+> Task :expo-log-box:javaPreCompileRelease
+> Task :expo:javaPreCompileRelease
+> Task :react-native-masked-view_masked-view:generateReleaseBuildConfig
+> Task :react-native-masked-view_masked-view:generateReleaseResValues
+> Task :react-native-masked-view_masked-view:generateReleaseResources
+> Task :react-native-masked-view_masked-view:packageReleaseResources
+> Task :react-native-masked-view_masked-view:parseReleaseLocalResources
+> Task :react-native-masked-view_masked-view:generateReleaseRFile
+> Task :react-native-masked-view_masked-view:javaPreCompileRelease
+
+> Task :react-native-masked-view_masked-view:compileReleaseJavaWithJavac
+注: /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/@react-native-masked-view/masked-view/android/src/main/java/org/reactnative/maskedview/RNCMaskedViewPackage.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :react-native-masked-view_masked-view:mergeReleaseGeneratedProguardFiles
+> Task :react-native-masked-view_masked-view:exportReleaseConsumerProguardFiles
+> Task :app:buildKotlinToolingMetadata
+
+> Task :react-native-svg:compileReleaseJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateReleaseBuildConfig
+> Task :react-native-svg:mergeReleaseGeneratedProguardFiles
+> Task :react-native-svg:exportReleaseConsumerProguardFiles
+> Task :expo:writeReleaseAarMetadata
+> Task :expo-constants:writeReleaseAarMetadata
+> Task :expo-log-box:writeReleaseAarMetadata
+> Task :expo-modules-core:writeReleaseAarMetadata
+> Task :react-native-gesture-handler:writeReleaseAarMetadata
+> Task :react-native-svg:bundleLibCompileToJarRelease
+> Task :react-native-masked-view_masked-view:writeReleaseAarMetadata
+> Task :react-native-reanimated:writeReleaseAarMetadata
+> Task :react-native-safe-area-context:writeReleaseAarMetadata
+> Task :react-native-screens:writeReleaseAarMetadata
+> Task :react-native-svg:writeReleaseAarMetadata
+> Task :expo:extractDeepLinksRelease
+
+> Task :react-native-worklets:buildCMakeRelWithDebInfo[arm64-v8a][worklets]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-worklets/android/build/intermediates/cxx/RelWithDebInfo/6z4m2n1u/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-worklets/android/build/intermediates/cxx/RelWithDebInfo/6z4m2n1u/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :expo:processReleaseManifest
+> Task :expo-constants:extractDeepLinksRelease
+> Task :expo-constants:processReleaseManifest
+> Task :expo-log-box:extractDeepLinksRelease
+> Task :expo-log-box:processReleaseManifest
+> Task :expo-modules-core:extractDeepLinksRelease
+
+> Task :expo-modules-core:processReleaseManifest
+/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/AndroidManifest.xml:8:9-11:45 Warning:
+	meta-data#com.facebook.soloader.enabled@android:value was tagged at AndroidManifest.xml:8 to replace other declarations but no other declaration present
+
+> Task :react-native-gesture-handler:extractDeepLinksRelease
+> Task :react-native-gesture-handler:processReleaseManifest
+> Task :react-native-masked-view_masked-view:extractDeepLinksRelease
+> Task :react-native-masked-view_masked-view:processReleaseManifest
+> Task :react-native-reanimated:extractDeepLinksRelease
+> Task :react-native-reanimated:processReleaseManifest
+> Task :react-native-safe-area-context:extractDeepLinksRelease
+
+> Task :react-native-safe-area-context:processReleaseManifest
+package="com.th3rdwave.safeareacontext" found in source AndroidManifest.xml: /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.th3rdwave.safeareacontext" from the source AndroidManifest.xml: /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+
+> Task :react-native-screens:extractDeepLinksRelease
+> Task :react-native-screens:processReleaseManifest
+> Task :react-native-svg:extractDeepLinksRelease
+> Task :react-native-svg:processReleaseManifest
+> Task :react-native-masked-view_masked-view:bundleLibCompileToJarRelease
+> Task :react-native-safe-area-context:bundleLibCompileToJarRelease
+> Task :expo:prepareReleaseArtProfile
+> Task :expo-constants:prepareReleaseArtProfile
+> Task :expo-log-box:prepareReleaseArtProfile
+> Task :expo-modules-core:prepareReleaseArtProfile
+> Task :react-native-gesture-handler:prepareReleaseArtProfile
+> Task :react-native-masked-view_masked-view:prepareReleaseArtProfile
+> Task :react-native-reanimated:prepareReleaseArtProfile
+> Task :react-native-safe-area-context:prepareReleaseArtProfile
+> Task :react-native-screens:prepareReleaseArtProfile
+> Task :react-native-svg:prepareReleaseArtProfile
+> Task :react-native-masked-view_masked-view:bundleLibRuntimeToJarRelease
+> Task :react-native-safe-area-context:bundleLibRuntimeToJarRelease
+> Task :react-native-svg:bundleLibRuntimeToJarRelease
+> Task :react-native-masked-view_masked-view:processReleaseJavaRes NO-SOURCE
+> Task :react-native-safe-area-context:processReleaseJavaRes
+> Task :react-native-svg:processReleaseJavaRes NO-SOURCE
+> Task :expo:mergeReleaseShaders
+> Task :expo:compileReleaseShaders NO-SOURCE
+> Task :expo:generateReleaseAssets UP-TO-DATE
+> Task :expo:mergeReleaseAssets
+> Task :expo-constants:mergeReleaseShaders
+> Task :expo-constants:compileReleaseShaders NO-SOURCE
+> Task :expo-constants:generateReleaseAssets UP-TO-DATE
+
+> Task :react-native-worklets:externalNativeBuildRelease
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-worklets/android/build/intermediates/cmake/release/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-worklets/android/build/intermediates/cmake/release/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :react-native-worklets:generateJsonModelRelease
+> Task :react-native-worklets:prefabReleaseConfigurePackage
+> Task :expo-constants:mergeReleaseAssets
+> Task :react-native-worklets:prefabReleasePackage
+> Task :react-native-worklets:mergeReleaseJniLibFolders
+> Task :react-native-reanimated:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-reanimated:generateJsonModelRelease
+> Task :react-native-reanimated:prefabReleaseConfigurePackage
+> Task :react-native-worklets:mergeReleaseNativeLibs
+> Task :react-native-worklets:copyReleaseJniLibsProjectOnly
+> Task :expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a]
+
+> Task :expo-modules-core:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/expo-modules-core/android/build/intermediates/cxx/RelWithDebInfo/1p6g6i55/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/expo-modules-core/android/build/intermediates/cxx/RelWithDebInfo/1p6g6i55/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :app:createBundleReleaseJsAndAssets
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+
+> Task :expo-modules-core:mergeReleaseNativeLibs
+> Task :expo-modules-core:copyReleaseJniLibsProjectOnly
+
+> Task :app:createBundleReleaseJsAndAssets
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:16041) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+
+> Task :react-native-screens:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:70:9 The corresponding parameter in the supertype 'BaseReactPackage' is named 'name'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:71:9 The corresponding parameter in the supertype 'BaseReactPackage' is named 'reactContext'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:83:17 'constructor(name: String, className: String, canOverrideExistingModule: Boolean, needsEagerInit: Boolean, hasConstants: Boolean, isCxxModule: Boolean, isTurboModule: Boolean): ReactModuleInfo' is deprecated. This constructor is deprecated and will be removed in the future. Use ReactModuleInfo(String, String, boolean, boolean, boolean, boolean)].
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:54:77 Unchecked cast of '(CoordinatorLayout.Behavior<View!>?..CoordinatorLayout.Behavior<*>?)' to 'BottomSheetBehavior<Screen>'.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:59:33 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/Screen.kt:516:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainer.kt:250:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainer.kt:260:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:225:37 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:242:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:258:22 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenFragment.kt:327:22 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenModalFragment.kt:180:22 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStack.kt:120:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:173:18 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:230:31 'var targetElevation: Float' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:233:13 'fun setHasOptionsMenu(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:443:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:450:22 'fun onPrepareOptionsMenu(p0: Menu): Unit' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:453:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:458:22 'fun onCreateOptionsMenu(p0: Menu, p1: MenuInflater): Unit' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:199:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:209:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:48:42 'fun replaceSystemWindowInsets(p0: Int, p1: Int, p2: Int, p3: Int): @NonNull() WindowInsetsCompat' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:49:39 'val systemWindowInsetLeft: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:51:39 'val systemWindowInsetRight: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:52:39 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt:100:14 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarView.kt:137:29 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:7:8 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:25:13 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:32:9 The corresponding parameter in the supertype 'ReactViewGroup' is named 'left'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:33:9 The corresponding parameter in the supertype 'ReactViewGroup' is named 'top'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:34:9 The corresponding parameter in the supertype 'ReactViewGroup' is named 'right'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:35:9 The corresponding parameter in the supertype 'ReactViewGroup' is named 'bottom'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:71:9 The corresponding parameter in the supertype 'RootView' is named 'childView'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:72:9 The corresponding parameter in the supertype 'RootView' is named 'ev'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:79:46 The corresponding parameter in the supertype 'RootView' is named 'ev'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:83:9 The corresponding parameter in the supertype 'RootView' is named 'childView'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:84:9 The corresponding parameter in the supertype 'RootView' is named 'ev'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/BottomSheetDialogRootView.kt:95:34 The corresponding parameter in the supertype 'RootView' is named 't'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:64:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchX'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:65:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchY'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:69:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchX'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/bottomsheet/DimmingView.kt:70:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchY'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/common/event/BaseEventEmitter.kt:12:38 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:64:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchX'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:65:9 The corresponding parameter in the supertype 'ReactCompoundView' is named 'touchY'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:69:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchX'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/dimmingview/DimmingView.kt:70:9 The corresponding parameter in the supertype 'ReactCompoundViewGroup' is named 'touchY'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:11:8 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:39:33 'fun getEventDispatcher(context: ReactContext, uiManagerType: Int): EventDispatcher?' is deprecated. UIManagerType is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetContentView.kt:44:13 'object ReactFeatureFlags : Any' is deprecated. Use com.facebook.react.internal.featureflags.ReactNativeFeatureFlags instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/modals/formsheet/FormSheetHostViewManager.kt:38:9 The corresponding parameter in the supertype 'FormSheetHostViewManager' is named 'view'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/gamma/tabs/host/TabsHostViewManager.kt:44:9 The corresponding parameter in the supertype 'TabsHostViewManager' is named 'view'. This may cause problems when calling this function with named arguments.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/safearea/SafeAreaView.kt:143:45 'fun consumeDisplayCutout(): @NonNull() WindowInsetsCompat' is deprecated. Deprecated in Java.
+
+> Task :react-native-worklets:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-worklets:generateReleaseBuildConfig
+> Task :react-native-worklets:generateReleaseResValues
+> Task :react-native-worklets:generateReleaseResources
+> Task :react-native-worklets:packageReleaseResources
+> Task :react-native-worklets:parseReleaseLocalResources
+> Task :react-native-worklets:generateReleaseRFile
+> Task :react-native-worklets:compileReleaseKotlin
+> Task :react-native-worklets:javaPreCompileRelease
+> Task :react-native-worklets:compileReleaseJavaWithJavac
+> Task :react-native-worklets:bundleLibCompileToJarRelease
+> Task :react-native-screens:compileReleaseJavaWithJavac
+> Task :react-native-screens:mergeReleaseGeneratedProguardFiles
+> Task :react-native-screens:exportReleaseConsumerProguardFiles
+
+> Task :app:createBundleReleaseJsAndAssets
+Android Bundled 8942ms node_modules/expo-router/entry.js (4614 modules)
+Writing bundle output to: /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/build/generated/assets/react/release/index.android.bundle
+Writing sourcemap output to: /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/build/intermediates/sourcemaps/react/release/index.android.bundle.packager.map
+Copying 838 asset files
+Done writing bundle output
+Done writing sourcemap output
+
+> Task :expo-modules-core:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/apploader/AppLoaderProvider.kt:34:52 Unchecked cast of 'Class<*>!' to 'Class<out HeadlessAppLoader>'.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:14:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:22:8 'typealias ErrorManagerModule = JSLoggerModule' is deprecated. Use JSLoggerModule instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:61:13 'val hostingRuntimeContext: MainRuntime' is deprecated. Use AppContext.runtimeContext instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:271:21 'typealias ErrorManagerModule = JSLoggerModule' is deprecated. Use JSLoggerModule instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:380:21 'val DEFAULT: Int' is deprecated. UIManagerType.DEFAULT will be deleted in the next release of React Native. Use [LEGACY] instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:381:10 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/defaultmodules/NativeModulesProxyModule.kt:16:5 'fun Constants(legacyConstantsProvider: () -> Map<String, Any?>): Unit' is deprecated. Use `Constant` or `Property` instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/events/KModuleEventEmitterWrapper.kt:99:21 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/events/KModuleEventEmitterWrapper.kt:108:21 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewDefinitionBuilder.kt:470:16 'val errorManager: JSLoggerModule?' is deprecated. Use AppContext.jsLogger instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewDefinitionBuilder.kt:470:30 'fun reportExceptionToLogBox(codedException: CodedException): Unit' is deprecated. Use appContext.jsLogger.error(...) instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewManagerDefinition.kt:41:16 'val errorManager: JSLoggerModule?' is deprecated. Use AppContext.jsLogger instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewManagerDefinition.kt:41:30 'fun reportExceptionToLogBox(codedException: CodedException): Unit' is deprecated. Use appContext.jsLogger.error(...) instead.
+
+> Task :react-native-reanimated:buildCMakeRelWithDebInfo[arm64-v8a][reanimated]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-reanimated/android/build/intermediates/cxx/RelWithDebInfo/63m2n3j4/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-reanimated/android/build/intermediates/cxx/RelWithDebInfo/63m2n3j4/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :expo-modules-core:compileReleaseJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :expo-modules-core:bundleLibCompileToJarRelease
+
+> Task :expo-constants:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo-constants/android/src/main/java/expo/modules/constants/ConstantsModule.kt:13:5 'fun Constants(legacyConstantsProvider: () -> Map<String, Any?>): Unit' is deprecated. Use `Constant` or `Property` instead.
+
+> Task :react-native-reanimated:externalNativeBuildRelease
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-reanimated/android/build/intermediates/cmake/release/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-reanimated/android/build/intermediates/cmake/release/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :expo-constants:compileReleaseJavaWithJavac
+> Task :expo-constants:bundleLibCompileToJarRelease
+> Task :react-native-reanimated:prefabReleasePackage
+> Task :react-native-gesture-handler:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-reanimated:mergeReleaseNativeLibs
+> Task :expo-log-box:compileReleaseKotlin
+> Task :react-native-reanimated:copyReleaseJniLibsProjectOnly
+> Task :expo-log-box:compileReleaseJavaWithJavac
+> Task :expo-log-box:bundleLibCompileToJarRelease
+
+> Task :react-native-gesture-handler:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-gesture-handler/android/build/intermediates/cxx/RelWithDebInfo/1l3t1k52/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/node_modules/react-native-gesture-handler/android/build/intermediates/cxx/RelWithDebInfo/1l3t1k52/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :react-native-gesture-handler:mergeReleaseNativeLibs
+> Task :react-native-gesture-handler:copyReleaseJniLibsProjectOnly
+> Task :expo-modules-core:mergeReleaseGeneratedProguardFiles
+> Task :expo-modules-core:exportReleaseConsumerProguardFiles
+> Task :react-native-worklets:mergeReleaseGeneratedProguardFiles
+> Task :react-native-worklets:exportReleaseConsumerProguardFiles
+> Task :expo-log-box:mergeReleaseGeneratedProguardFiles
+> Task :expo-log-box:exportReleaseConsumerProguardFiles
+> Task :expo-constants:mergeReleaseGeneratedProguardFiles
+> Task :expo-constants:exportReleaseConsumerProguardFiles
+> Task :react-native-worklets:writeReleaseAarMetadata
+> Task :react-native-worklets:extractDeepLinksRelease
+> Task :react-native-worklets:processReleaseManifest
+> Task :react-native-screens:bundleLibCompileToJarRelease
+> Task :react-native-worklets:prepareReleaseArtProfile
+> Task :expo-constants:bundleLibRuntimeToJarRelease
+> Task :expo-log-box:bundleLibRuntimeToJarRelease
+> Task :expo-modules-core:bundleLibRuntimeToJarRelease
+> Task :react-native-screens:bundleLibRuntimeToJarRelease
+> Task :react-native-worklets:bundleLibRuntimeToJarRelease
+> Task :expo-constants:processReleaseJavaRes
+> Task :expo-log-box:processReleaseJavaRes
+
+> Task :react-native-reanimated:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/NodesManager.kt:13:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/NodesManager.kt:58:95 'fun resolveCustomDirectEventName(eventName: String): String?' is deprecated.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/NodesManager.kt:234:29 'fun receiveEvent(surfaceId: Int, targetTag: Int, eventName: String, canCoalesceEvent: Boolean, customCoalesceKey: Int, params: WritableMap?, category: Int): Unit' is deprecated. Use the overload with eventTimestamp parameter instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/ReanimatedPackage.kt:5:8 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/ReanimatedPackage.kt:60:73 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/ReanimatedPackage.kt:61:63 'val reactNativeHost: ReactNativeHost' is deprecated. You should not use ReactNativeHost directly in the New Architecture. Use ReactHost instead.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/EventHandler.kt:7:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/EventHandler.kt:25:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/EventHandler.kt:38:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/EventHandler.kt:48:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/EventHandler.kt:57:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/NoopEventHandler.kt:8:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/NoopEventHandler.kt:20:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/NoopEventHandler.kt:29:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/nativeProxy/NoopEventHandler.kt:37:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-reanimated/android/src/main/java/com/swmansion/reanimated/sensor/ReanimatedSensor.kt:28:26 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+
+> Task :expo-modules-core:processReleaseJavaRes
+> Task :react-native-screens:processReleaseJavaRes
+> Task :react-native-worklets:processReleaseJavaRes
+> Task :expo-log-box:mergeReleaseShaders
+> Task :expo-log-box:compileReleaseShaders NO-SOURCE
+> Task :expo-log-box:generateReleaseAssets UP-TO-DATE
+> Task :expo-log-box:mergeReleaseAssets
+> Task :expo-modules-core:mergeReleaseShaders
+> Task :expo-modules-core:compileReleaseShaders NO-SOURCE
+> Task :expo-modules-core:generateReleaseAssets UP-TO-DATE
+> Task :expo-modules-core:mergeReleaseAssets
+> Task :react-native-gesture-handler:mergeReleaseShaders
+> Task :react-native-gesture-handler:compileReleaseShaders NO-SOURCE
+> Task :react-native-gesture-handler:generateReleaseAssets UP-TO-DATE
+> Task :react-native-gesture-handler:mergeReleaseAssets
+> Task :react-native-masked-view_masked-view:mergeReleaseShaders
+> Task :react-native-masked-view_masked-view:compileReleaseShaders NO-SOURCE
+> Task :react-native-masked-view_masked-view:generateReleaseAssets UP-TO-DATE
+> Task :react-native-masked-view_masked-view:mergeReleaseAssets
+> Task :react-native-safe-area-context:mergeReleaseShaders
+> Task :react-native-safe-area-context:compileReleaseShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateReleaseAssets UP-TO-DATE
+> Task :react-native-safe-area-context:mergeReleaseAssets
+> Task :react-native-screens:mergeReleaseShaders
+> Task :react-native-screens:compileReleaseShaders NO-SOURCE
+> Task :react-native-screens:generateReleaseAssets UP-TO-DATE
+> Task :react-native-screens:mergeReleaseAssets
+> Task :react-native-svg:mergeReleaseShaders
+> Task :react-native-svg:compileReleaseShaders NO-SOURCE
+> Task :react-native-svg:generateReleaseAssets UP-TO-DATE
+> Task :react-native-svg:mergeReleaseAssets
+> Task :react-native-worklets:mergeReleaseShaders
+> Task :react-native-worklets:compileReleaseShaders NO-SOURCE
+> Task :react-native-worklets:generateReleaseAssets UP-TO-DATE
+> Task :react-native-worklets:mergeReleaseAssets
+> Task :expo:extractProguardFiles
+> Task :expo-constants:createFullJarRelease
+> Task :expo-constants:extractProguardFiles
+> Task :react-native-reanimated:compileReleaseJavaWithJavac
+> Task :react-native-reanimated:bundleLibCompileToJarRelease
+> Task :expo-modules-core:createFullJarRelease
+> Task :react-native-reanimated:mergeReleaseGeneratedProguardFiles
+> Task :react-native-reanimated:exportReleaseConsumerProguardFiles
+> Task :react-native-reanimated:bundleLibRuntimeToJarRelease
+> Task :react-native-reanimated:processReleaseJavaRes
+> Task :react-native-reanimated:mergeReleaseShaders
+> Task :react-native-reanimated:compileReleaseShaders NO-SOURCE
+> Task :react-native-reanimated:generateReleaseAssets UP-TO-DATE
+> Task :react-native-reanimated:mergeReleaseAssets
+> Task :expo-modules-core:extractProguardFiles
+> Task :react-native-worklets:createFullJarRelease
+> Task :react-native-worklets:extractProguardFiles
+
+> Task :expo:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/ExpoModulesPackage.kt:34:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:22:8 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:102:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:102:43 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:103:21 'val reactInstanceManager: ReactInstanceManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/fetch/ExpoFetchModule.kt:33:39 'constructor(reactContext: ReactContext): ForwardingCookieHandler' is deprecated. Use the default constructor.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:44:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:46:11 'fun deallocate(): Unit' is deprecated. Use sharedObjectDidRelease() instead.
+
+> Task :react-native-worklets:generateReleaseLintModel
+> Task :react-native-worklets:prepareLintJarForPublish
+> Task :expo-modules-core:generateReleaseLintModel
+> Task :expo-modules-core:prepareLintJarForPublish
+> Task :expo-constants:generateReleaseLintModel
+> Task :expo-constants:prepareLintJarForPublish
+> Task :expo-log-box:createFullJarRelease
+> Task :expo-log-box:extractProguardFiles
+> Task :expo-log-box:generateReleaseLintModel
+> Task :expo-log-box:prepareLintJarForPublish
+> Task :react-native-gesture-handler:extractProguardFiles
+> Task :react-native-reanimated:createFullJarRelease
+> Task :react-native-reanimated:extractProguardFiles
+> Task :expo:compileReleaseJavaWithJavac
+> Task :expo:mergeReleaseGeneratedProguardFiles
+> Task :react-native-reanimated:generateReleaseLintModel
+> Task :expo:exportReleaseConsumerProguardFiles
+> Task :react-native-reanimated:prepareLintJarForPublish
+> Task :expo:bundleLibCompileToJarRelease
+> Task :expo:bundleLibRuntimeToJarRelease
+> Task :expo:processReleaseJavaRes
+> Task :react-native-svg:createFullJarRelease
+> Task :expo:createFullJarRelease
+> Task :react-native-svg:extractProguardFiles
+> Task :react-native-svg:generateReleaseLintModel
+> Task :react-native-svg:prepareLintJarForPublish
+> Task :react-native-gesture-handler:prepareLintJarForPublish
+> Task :react-native-masked-view_masked-view:createFullJarRelease
+> Task :react-native-masked-view_masked-view:extractProguardFiles
+> Task :react-native-masked-view_masked-view:generateReleaseLintModel
+> Task :react-native-masked-view_masked-view:prepareLintJarForPublish
+> Task :react-native-safe-area-context:createFullJarRelease
+> Task :react-native-safe-area-context:extractProguardFiles
+> Task :react-native-safe-area-context:generateReleaseLintModel
+> Task :react-native-safe-area-context:prepareLintJarForPublish
+> Task :react-native-screens:createFullJarRelease
+> Task :react-native-screens:extractProguardFiles
+> Task :react-native-screens:generateReleaseLintModel
+> Task :react-native-screens:prepareLintJarForPublish
+> Task :react-native-gesture-handler:stripReleaseDebugSymbols
+> Task :react-native-gesture-handler:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo:generateReleaseLintModel
+> Task :react-native-gesture-handler:extractDeepLinksForAarRelease
+> Task :expo:prepareLintJarForPublish
+> Task :react-native-safe-area-context:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-reanimated:extractDeepLinksForAarRelease
+> Task :react-native-reanimated:extractReleaseAnnotations
+> Task :react-native-reanimated:mergeReleaseConsumerProguardFiles
+> Task :react-native-reanimated:mergeReleaseJavaResource
+> Task :react-native-reanimated:stripReleaseDebugSymbols
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:extractDeepLinksForAarRelease
+> Task :react-native-reanimated:syncReleaseLibJars
+> Task :react-native-safe-area-context:extractReleaseAnnotations
+> Task :react-native-safe-area-context:mergeReleaseConsumerProguardFiles
+> Task :react-native-reanimated:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:mergeReleaseJavaResource
+> Task :react-native-safe-area-context:syncReleaseLibJars
+> Task :react-native-safe-area-context:bundleReleaseLocalLintAar
+> Task :react-native-screens:stripReleaseDebugSymbols
+> Task :react-native-screens:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-screens:extractDeepLinksForAarRelease
+> Task :react-native-screens:extractReleaseAnnotations
+> Task :react-native-screens:mergeReleaseConsumerProguardFiles
+> Task :react-native-screens:mergeReleaseJavaResource
+> Task :react-native-reanimated:bundleReleaseLocalLintAar
+> Task :react-native-screens:syncReleaseLibJars
+> Task :react-native-screens:bundleReleaseLocalLintAar
+> Task :expo:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo:extractDeepLinksForAarRelease
+> Task :expo:extractReleaseAnnotations
+> Task :expo:mergeReleaseConsumerProguardFiles
+> Task :expo:mergeReleaseJavaResource
+> Task :expo:syncReleaseLibJars
+> Task :expo:bundleReleaseLocalLintAar
+> Task :expo-modules-core:extractDeepLinksForAarRelease
+> Task :expo-modules-core:extractReleaseAnnotations
+> Task :expo-modules-core:mergeReleaseConsumerProguardFiles
+> Task :expo-modules-core:mergeReleaseJavaResource
+> Task :expo-modules-core:stripReleaseDebugSymbols
+> Task :react-native-worklets:stripReleaseDebugSymbols
+> Task :react-native-worklets:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-worklets:extractDeepLinksForAarRelease
+> Task :react-native-worklets:extractReleaseAnnotations
+> Task :react-native-worklets:mergeReleaseConsumerProguardFiles
+> Task :react-native-worklets:mergeReleaseJavaResource
+> Task :react-native-worklets:syncReleaseLibJars
+> Task :react-native-worklets:bundleReleaseLocalLintAar
+> Task :react-native-masked-view_masked-view:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-masked-view_masked-view:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-masked-view_masked-view:extractDeepLinksForAarRelease
+> Task :react-native-masked-view_masked-view:extractReleaseAnnotations
+> Task :react-native-masked-view_masked-view:mergeReleaseConsumerProguardFiles
+> Task :react-native-masked-view_masked-view:mergeReleaseJavaResource
+> Task :react-native-masked-view_masked-view:syncReleaseLibJars
+> Task :react-native-masked-view_masked-view:bundleReleaseLocalLintAar
+> Task :react-native-svg:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-svg:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-svg:extractDeepLinksForAarRelease
+> Task :react-native-svg:extractReleaseAnnotations
+> Task :react-native-svg:mergeReleaseConsumerProguardFiles
+> Task :react-native-svg:mergeReleaseJavaResource
+> Task :expo-modules-core:syncReleaseLibJars
+> Task :react-native-svg:syncReleaseLibJars
+> Task :react-native-svg:bundleReleaseLocalLintAar
+> Task :expo-modules-core:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-log-box:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-log-box:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-log-box:extractDeepLinksForAarRelease
+> Task :expo-log-box:extractReleaseAnnotations
+> Task :expo-log-box:mergeReleaseConsumerProguardFiles
+> Task :expo-modules-core:bundleReleaseLocalLintAar
+> Task :expo-log-box:mergeReleaseJavaResource
+> Task :expo-log-box:syncReleaseLibJars
+> Task :expo-log-box:bundleReleaseLocalLintAar
+> Task :expo-constants:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-constants:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-constants:extractDeepLinksForAarRelease
+> Task :expo-constants:extractReleaseAnnotations
+> Task :expo-constants:mergeReleaseConsumerProguardFiles
+> Task :expo-constants:mergeReleaseJavaResource
+> Task :expo-constants:syncReleaseLibJars
+> Task :expo-constants:bundleReleaseLocalLintAar
+> Task :expo-constants:writeReleaseLintModelMetadata
+> Task :expo-log-box:writeReleaseLintModelMetadata
+> Task :expo-modules-core:writeReleaseLintModelMetadata
+> Task :react-native-worklets:writeReleaseLintModelMetadata
+
+> Task :react-native-gesture-handler:compileReleaseKotlin
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/Extensions.kt:8:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/Extensions.kt:13:29 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/Extensions.kt:14:32 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+
+> Task :expo:writeReleaseLintModelMetadata
+> Task :react-native-gesture-handler:compileReleaseJavaWithJavac
+> Task :react-native-gesture-handler:mergeReleaseGeneratedProguardFiles
+> Task :react-native-gesture-handler:exportReleaseConsumerProguardFiles
+> Task :react-native-gesture-handler:bundleLibCompileToJarRelease
+> Task :react-native-gesture-handler:bundleLibRuntimeToJarRelease
+> Task :react-native-gesture-handler:processReleaseJavaRes
+> Task :react-native-gesture-handler:createFullJarRelease
+> Task :expo-constants:lintVitalAnalyzeRelease
+> Task :react-native-gesture-handler:generateReleaseLintModel
+> Task :react-native-gesture-handler:extractReleaseAnnotations
+> Task :react-native-gesture-handler:mergeReleaseConsumerProguardFiles
+> Task :react-native-gesture-handler:mergeReleaseJavaResource
+> Task :react-native-gesture-handler:syncReleaseLibJars
+> Task :react-native-gesture-handler:bundleReleaseLocalLintAar
+> Task :expo-log-box:lintVitalAnalyzeRelease
+> Task :react-native-reanimated:writeReleaseLintModelMetadata
+> Task :react-native-svg:writeReleaseLintModelMetadata
+> Task :expo:lintVitalAnalyzeRelease
+> Task :react-native-gesture-handler:writeReleaseLintModelMetadata
+> Task :react-native-masked-view_masked-view:lintVitalAnalyzeRelease
+> Task :react-native-masked-view_masked-view:writeReleaseLintModelMetadata
+> Task :react-native-reanimated:lintVitalAnalyzeRelease SKIPPED
+> Task :react-native-safe-area-context:lintVitalAnalyzeRelease
+> Task :react-native-safe-area-context:writeReleaseLintModelMetadata
+> Task :react-native-gesture-handler:lintVitalAnalyzeRelease
+> Task :react-native-screens:writeReleaseLintModelMetadata
+> Task :react-native-svg:lintVitalAnalyzeRelease
+> Task :react-native-worklets:lintVitalAnalyzeRelease SKIPPED
+> Task :expo:generateReleaseLintVitalModel
+> Task :expo-constants:generateReleaseLintVitalModel
+> Task :expo-log-box:generateReleaseLintVitalModel
+> Task :expo-modules-core:generateReleaseLintVitalModel
+> Task :react-native-gesture-handler:generateReleaseLintVitalModel
+> Task :react-native-masked-view_masked-view:generateReleaseLintVitalModel
+> Task :react-native-reanimated:generateReleaseLintVitalModel
+> Task :react-native-safe-area-context:generateReleaseLintVitalModel
+> Task :react-native-screens:generateReleaseLintVitalModel
+> Task :react-native-svg:generateReleaseLintVitalModel
+> Task :react-native-worklets:generateReleaseLintVitalModel
+> Task :expo-modules-core:lintVitalAnalyzeRelease
+> Task :react-native-screens:lintVitalAnalyzeRelease
+> Task :app:configureCMakeRelWithDebInfo[arm64-v8a]
+
+> Task :app:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/build/intermediates/cxx/RelWithDebInfo/6q1n39j2/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+C/C++: Hard link from '/Users/xxx/.gradle/caches/9.3.1/transforms/a2ad667c1455f942621506f7853c7d9d/transformed/react-android-0.86.3-release/prefab/modules/reactnative/libs/android.arm64-v8a/libreactnative.so' to '/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/build/intermediates/cxx/RelWithDebInfo/6q1n39j2/obj/arm64-v8a/libreactnative.so' failed. Doing a slower copy instead.
+
+> Task :app:generateReleaseResValues
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:checkReleaseAarMetadata
+> Task :app:mergeReleaseNativeLibs
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+
+> Task :app:processReleaseMainManifest
+/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/src/main/AndroidManifest.xml:4:3-88 Warning:
+	uses-permission#android.permission.RECORD_AUDIO was tagged at AndroidManifest.xml:4 to remove other declarations but no other declaration present
+/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/src/main/AndroidManifest.xml:5:3-95 Warning:
+	uses-permission#android.permission.SYSTEM_ALERT_WINDOW was tagged at AndroidManifest.xml:5 to remove other declarations but no other declaration present
+/Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/android/app/src/main/AndroidManifest.xml Warning:
+	provider#expo.modules.filesystem.FileSystemFileProvider@android:authorities was tagged at AndroidManifest.xml:0 to replace other declarations but no other declaration present
+
+> Task :app:expoReleaseOverrideMaxSdkConflicts
+[33m---------- Expo Max Sdk Override Plugin ----------[0m
+[32m>>> No 'android:maxSdkVersion' conflicts found[0m
+[33m--------------------------------------------------[0m
+
+> Task :app:processReleaseManifest
+> Task :app:processReleaseManifestForPackage
+> Task :app:javaPreCompileRelease
+> Task :app:parseReleaseLocalResources
+> Task :app:mergeReleaseArtProfile
+> Task :app:extractProguardFiles
+> Task :app:mergeReleaseStartupProfile
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:stripReleaseDebugSymbols
+> Task :app:compressReleaseAssets
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:mergeReleaseResources
+> Task :app:mergeReleaseNativeDebugMetadata
+> Task :app:processReleaseResources
+> Task :app:compileReleaseKotlin
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:processReleaseJavaRes
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:mergeReleaseJavaResource
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+[Incubating] Problems report is available at: file:///Volumes/xxx%E7%9A%84%E7%A1%AC%E7%9B%98/%E7%A1%AC%E7%9B%98/%E9%A1%B9%E7%9B%AE%E5%A4%87%E4%BB%BD/0910/%E9%99%88-0910-%E9%9F%A9%E8%AF%ADAPP-1500/movie-rec-app/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 10s
+520 actionable tasks: 492 executed, 28 up-to-date
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+APK: 78.99 MB / 75.33 MiB
+2098b38389e82377e7c1ba08ac593bb9a452a6f20895fc5fb3799cc808c19e70  /Volumes/xxx的硬盘/硬盘/项目备份/0910/陈-0910-韩语APP-1500/movie-rec-app/../movie-rec-ko.apk

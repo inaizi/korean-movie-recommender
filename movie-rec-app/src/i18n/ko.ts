@@ -1,0 +1,155 @@
+// src/i18n/ko.ts
+
+export const format = {
+  progress: (current: number, total: number) => `${current} / ${total}`,
+  runtime: (minutes: number) => `${minutes}분`,
+  genreSection: (genre: string) => `${genre} 영화 좋아하시죠?`,
+  elapsedTime: (ms: number) => `${ms}ms`,
+  similarMovie: (title: string) =>
+    `높은 별점을 준 ‘${title}’ 같은 영화예요`,
+  preferredGenre: (genre: string) => `자주 보는 ${genre} 영화예요`,
+  ratingsRemoval: (count: number) =>
+    `${count}편의 영화에 남긴 평가를 삭제해요. 삭제한 평가는 복구할 수 없어요. 찜한 영화는 그대로 유지돼요.`,
+} as const;
+
+export const ko = {
+  tabs: {
+    home: '홈',
+    search: '검색',
+    watchlist: '찜',
+    profile: '내 취향',
+  },
+  onboarding: {
+    instruction:
+      '영화 카드를 넘기며 취향을 알려 주세요. 마음에 들면 오른쪽, 아니면 왼쪽으로 밀어 주세요.',
+    watchedHint: '이미 본 영화는 위로 밀어 주세요.',
+    skipHint: '잘 모르는 영화는 건너뛰어도 돼요.',
+    progress: format.progress,
+    dislike: '싫어요',
+    like: '좋아요',
+    skip: '건너뛰기',
+    watched: '봤어요',
+    likeWatermark: 'LIKE',
+    dislikeWatermark: 'NOPE',
+    completionTitle: '취향 분석을 마쳤어요',
+    completionSubtitle:
+      '알려 준 취향에 맞춰 영화를 골랐어요. 영화를 평가할수록 추천이 더 잘 맞아져요.',
+    completionAction: '추천 보러 가기',
+  },
+  home: {
+    featuredTitle: '오늘의 추천',
+    forYouTitle: '취향에 맞춰 골랐어요',
+    genreTitle: format.genreSection,
+    similarTasteTitle: '취향이 비슷한 사람들이 본 영화',
+    popularTitle: '지금 인기 있는 영화',
+    viewMore: '더보기',
+    viewDetails: '자세히 보기',
+    profileUpdated: '새로운 취향을 반영했어요',
+  },
+  detail: {
+    synopsis: '줄거리',
+    cast: '출연진',
+    director: '감독',
+    similarMovies: '비슷한 영화',
+    recommendationReason: '추천 이유',
+    addToWatchlist: '찜하기',
+    removeFromWatchlist: '찜 취소',
+    notInterested: '관심 없어요',
+    watchlistAdded: '찜했어요',
+    watchlistRemoved: '찜을 취소했어요',
+    notInterestedSaved: '관심 없는 영화로 표시했어요',
+    ratingPrompt: '이 영화는 어땠나요? 별점을 남겨 주세요.',
+    ratingHint: '별점을 남기면 다음 추천에 취향을 반영해요.',
+    ratingSaved: '평가를 저장했어요',
+    readMore: '더보기',
+    collapse: '접기',
+    ratingSource: 'MovieLens 평점',
+    runtime: format.runtime,
+  },
+  search: {
+    placeholder: '영화 제목을 검색하세요',
+    sortRecommended: '추천순',
+    sortRating: '평점순',
+    sortNewest: '최신순',
+    emptyTitle: '검색한 영화를 찾지 못했어요',
+    emptySubtitle:
+      '영화 제목을 짧게 입력하거나 다른 제목으로 검색해 보세요. 선택한 장르를 바꿔도 좋아요.',
+    genreFilterTitle: '장르로 찾기',
+    allGenres: '전체',
+  },
+  watchlist: {
+    savedTab: '찜한 영화',
+    ratedTab: '평가한 영화',
+    removeSaved: '찜 취소',
+    removeRated: '평가 삭제',
+    selectSaved: '찜 취소할 영화 선택',
+    selectRated: '평가를 삭제할 영화 선택',
+    removeRatingsHint: '평가 삭제 확인 창을 열어요.',
+    removeRatingsDialogTitle: '평가를 삭제할까요?',
+    removeRatingsDialogBody: format.ratingsRemoval,
+    savedEmptyTitle: '아직 찜한 영화가 없어요',
+    savedEmptySubtitle:
+      '보고 싶은 영화를 찜해 보세요. 찜한 영화는 여기에서 모아 볼 수 있어요.',
+    savedEmptyAction: '추천 보러 가기',
+    ratedEmptyTitle: '아직 평가한 영화가 없어요',
+    ratedEmptySubtitle:
+      '이미 본 영화에 별점을 남겨 주세요. 남긴 평가를 바탕으로 취향에 맞는 영화를 추천해요.',
+    ratedEmptyAction: '영화 평가하러 가기',
+  },
+  profile: {
+    ratedCountLabel: '평가한 영화 수',
+    averageRatingLabel: '내 평균 별점',
+    onboardingProgressLabel: '취향 알아보기',
+    genrePreferencesTitle: '내가 좋아하는 장르',
+    weightsTitle: '추천에 반영하는 비율',
+    collaborativeFiltering: '협업 필터링',
+    latentFactors: '잠재 요인',
+    content: '콘텐츠',
+    popularity: '인기도',
+    diversityTitle: '추천의 다양성',
+    diversityDescription:
+      '다양성을 높이면 평소 좋아하는 장르 밖의 영화도 더 많이 만날 수 있어요.',
+    recalculate: '추천 다시 계산',
+    elapsedTimeLabel: '추천 계산에 걸린 시간',
+    elapsedTime: format.elapsedTime,
+    presetsTitle: '다른 취향으로 추천 체험하기',
+    presetsDescription:
+      '내 평가를 체험용 평가로 바꾸고 추천이 어떻게 달라지는지 살펴보세요. 적용 전에 변경 내용을 확인해요.',
+    demoConfirmationHint: '기존 평가 변경에 대한 확인 창을 열어요.',
+    demoDialogTitle: '체험용 평가로 바꿀까요?',
+    demoReplaceDialogBody:
+      '지금까지 남긴 모든 평가를 선택한 체험용 평가로 바꿔요. 기존 평가는 복구할 수 없어요. 찜한 영화와 관심 없는 영화 설정은 유지돼요.',
+    demoClearDialogBody:
+      '신규 사용자 체험을 위해 지금까지 남긴 모든 평가를 지워요. 기존 평가는 복구할 수 없어요. 찜한 영화와 관심 없는 영화 설정은 유지돼요.',
+    demoReplaceConfirm: '평가 바꾸기',
+    demoClearConfirm: '평가 모두 지우기',
+    demoDialogCancel: '내 평가 유지하기',
+    thrillerFan: '스릴러 팬',
+    romanceFan: '로맨스 팬',
+    newUser: '신규 사용자',
+    reset: '취향 초기화',
+    resetDialogTitle: '취향을 초기화할까요?',
+    resetDialogBody:
+      '남긴 평가와 취향 설정을 지우고 취향 알아보기를 처음부터 시작해요. 초기화하면 이전 취향으로 되돌릴 수 없어요.',
+    resetDialogConfirm: '취향 초기화',
+    resetDialogCancel: '취향 유지하기',
+    dataSource:
+      '데이터 출처: MovieLens (GroupLens) · Wikidata · 한국어 위키백과 (CC BY-SA 4.0)',
+  },
+  reason: {
+    cf: format.similarMovie,
+    cfGeneral: '평가한 영화와 다른 이용자의 취향을 함께 반영했어요.',
+    svd: '취향 패턴에 잘 맞는 영화예요',
+    content: format.preferredGenre,
+    popularity: '지금 많은 사람들이 보고 있어요',
+  },
+  common: {
+    loading: '불러오는 중이에요',
+    retry: '다시 시도',
+    confirm: '확인',
+    cancel: '취소',
+    close: '닫기',
+    dataError:
+      '영화 정보를 제대로 불러오지 못했어요. 다시 시도해 주세요. 계속 같은 문제가 생기면 앱을 닫았다가 다시 열어 주세요.',
+  },
+} as const;

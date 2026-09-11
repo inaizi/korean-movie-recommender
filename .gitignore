@@ -1,0 +1,23 @@
+# .gitignore
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+.expo/
+coverage/
+movie-rec-app/android/
+movie-rec-app/ios/
+movie-rec-app-tmp/
+/data/
+movie-rec-pipeline/cache/
+movie-rec-pipeline/logs/
+*.apk
+*.apk.idsig
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
