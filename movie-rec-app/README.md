@@ -6,6 +6,8 @@
 
 项目使用 Expo SDK 57、React Native、TypeScript、Expo Router 和 Zustand。浅色界面采用暖白、墨绿与琥珀色，文案集中在 `src/i18n/ko.ts`。
 
+[完整运行录屏](../movie-rec-demo.mp4)（7 分 18 秒，1080×2400）展示最终 APK 的八组离线原生验收，全部检查通过。[视频时间索引与测试结果](../validation/recording.md)。
+
 ## 开发环境
 
 在 `movie-rec-app/` 下运行。`.nvmrc` 固定 Node 22.23.2；每次打开新终端应先切换到该版本。

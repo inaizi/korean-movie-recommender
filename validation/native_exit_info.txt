@@ -3,34 +3,38 @@ Last Timestamp of Persistence Into Persistent Storage: 2026-09-11 23:13:01.585
   package: com.moviereco.ko
     Historical Process Exit for uid=10197
         ApplicationExitInfo #0:
-          timestamp=2026-09-11 23:17:21.106 pid=17338 realUid=10197 packageUid=10197 definingUid=10197 user=0
+          timestamp=2026-09-12 01:41:27.598 pid=12286 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
-          importance=100 pss=0.00 rss=504MB description=stop com.moviereco.ko due to from pid 19359 state=empty trace=null
+          importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to from pid 21661 state=empty trace=null
         ApplicationExitInfo #1:
-          timestamp=2026-09-11 23:13:38.307 pid=15456 realUid=10197 packageUid=10197 definingUid=10197 user=0
+          timestamp=2026-09-12 01:37:43.128 pid=3279 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
-          importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to from pid 17307 state=empty trace=null
+          importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to from pid 12262 state=empty trace=null
         ApplicationExitInfo #2:
-          timestamp=2026-09-11 23:10:10.172 pid=13895 realUid=10197 packageUid=10197 definingUid=10197 user=0
+          timestamp=2026-09-12 01:34:13.016 pid=3045 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
           importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to clear data state=empty trace=null
         ApplicationExitInfo #3:
+          timestamp=2026-09-11 23:10:10.172 pid=13895 realUid=10197 packageUid=10197 definingUid=10197 user=0
+          process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to clear data state=empty trace=null
+        ApplicationExitInfo #4:
           timestamp=2026-09-11 23:03:53.212 pid=13704 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
           importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to installPackageLI state=empty trace=null
-        ApplicationExitInfo #4:
+        ApplicationExitInfo #5:
           timestamp=2026-09-11 22:54:29.202 pid=11398 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
           importance=100 pss=0.00 rss=511MB description=stop com.moviereco.ko due to from pid 13692 state=empty trace=null
-        ApplicationExitInfo #5:
+        ApplicationExitInfo #6:
           timestamp=2026-09-11 22:48:38.089 pid=9348 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
           importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to from pid 11385 state=empty trace=null
-        ApplicationExitInfo #6:
+        ApplicationExitInfo #7:
           timestamp=2026-09-11 22:43:53.233 pid=9032 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
           importance=100 pss=0.00 rss=0.00 description=stop com.moviereco.ko due to clear data state=empty trace=null
-        ApplicationExitInfo #7:
+        ApplicationExitInfo #8:
           timestamp=2026-09-11 22:43:01.583 pid=6581 realUid=10197 packageUid=10197 definingUid=10197 user=0
           process=com.moviereco.ko reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
           importance=100 pss=0.00 rss=328MB description=stop com.moviereco.ko due to installPackageLI state=empty trace=null

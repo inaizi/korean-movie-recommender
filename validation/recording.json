@@ -1,0 +1,90 @@
+{
+  "recorded_at": "2026-09-11T17:41:34.026735+00:00",
+  "video": "movie-rec-demo.mp4",
+  "apk_sha256": "2098b38389e82377e7c1ba08ac593bb9a452a6f20895fc5fb3799cc808c19e70",
+  "video_sha256": "9973644e8f3d5c8d478aafd13af4ab8af13c655303e8d4c75b9248214c3a75a8",
+  "device": "Pixel 6 emulator / Android 15 / arm64-v8a",
+  "airplane_mode": true,
+  "speed": 1,
+  "continuous": true,
+  "audio": false,
+  "checks_passed": 18,
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 2400
+      }
+    ],
+    "format": {
+      "duration": "438.315356",
+      "size": "71421075"
+    }
+  },
+  "chapters": [
+    {
+      "stage": "onboarding",
+      "title": "首次启动与引导手势",
+      "seconds": 2.07
+    },
+    {
+      "stage": "search",
+      "title": "搜索、排序、详情评分与收藏",
+      "seconds": 95.52
+    },
+    {
+      "stage": "empty_search",
+      "title": "搜索空状态",
+      "seconds": 162.25
+    },
+    {
+      "stage": "profile",
+      "title": "画像、推荐多样性与重启恢复",
+      "seconds": 174.65
+    },
+    {
+      "stage": "home",
+      "title": "首页反馈、归因与无效链接",
+      "seconds": 236.38
+    },
+    {
+      "stage": "removal",
+      "title": "删除确认、取消与收藏独立性",
+      "seconds": 295.47
+    },
+    {
+      "stage": "demos",
+      "title": "三种演示画像与冷启动推荐",
+      "seconds": 332.04
+    },
+    {
+      "stage": "reset",
+      "title": "重置取消、确认与再次启动",
+      "seconds": 415.54
+    }
+  ],
+  "video_validation": {
+    "full_decode_passed": true,
+    "decode_command": "ffmpeg -v error -xerror -i movie-rec-demo.mp4 -fps_mode passthrough -enc_time_base demux -f null -",
+    "packet_timestamps_strictly_increasing": true,
+    "decoded_frames": 4866,
+    "inspected_seconds": [
+      18,
+      105,
+      135,
+      185,
+      356,
+      429,
+      437,
+      438
+    ]
+  },
+  "native_errors": {
+    "crash": 0,
+    "anr": 0,
+    "react_native_js": 0
+  }
+}

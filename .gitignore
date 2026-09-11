@@ -17,6 +17,7 @@ movie-rec-pipeline/logs/
 *.apk
 *.apk.idsig
 *.aab
+movie-rec-demo.mp4
 *.jks
 *.keystore
 .env

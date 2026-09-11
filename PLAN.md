@@ -2,6 +2,8 @@
 
 > 2026-09-11 收尾完成：六阶段实现、最终签名 APK、两份 README、提案书和评估图表已交付。八组模拟器离线原生验收与双 review 闭环完成；实体手机尚未实测。
 
+2026-09-12 补充完成 [运行录屏](movie-rec-demo.mp4)：7 分 18 秒、1080×2400、连续正常速度录制；同步重新执行八组离线原生验收，全部通过。[时间索引与本轮测试结果](validation/recording.md) 已归档。
+
 ## 当前交付状态（2026-09-11）
 
 交付 [movie-rec-ko.apk](movie-rec-ko.apk)，78,986,577 bytes（78.99 MB / 75.33 MiB），通过严格 80,000,000 bytes 门槛；arm64-v8a，Android API 24 起，package `com.moviereco.ko`，版本 1.0.0。v2/v3 release 签名验证通过，模拟器安装文件与交付 APK 的 SHA-256 完全一致。校验详情及源码摘要见 [build.json](validation/build.json)。
@@ -10,7 +12,7 @@ App 自动化测试 **54/54**，TypeScript strict 检查通过；`src/recommende
 
 Python **27/27**，包括 **30 组主评估、18 组冷启动实际入口**的跨语言对照；资源验收 **9615/9615**。`data,train,eval,export` 四阶段已完整重跑，三份 CSV 与四组 PNG/PDF 已同步；后续缓存来源校验与非默认候选池修复不改变默认模型及结果，哈希和等价性证据已保存。最终指标以 [管线 README](movie-rec-pipeline/README.md) 和其链接的 CSV 为准。
 
-Pixel 6 / Android 15 / arm64 模拟器在飞行模式下执行八组原生验收：首次引导、搜索与详情、空搜索、画像/λ与重启恢复、首页反馈与无效深链、评分/收藏删除、三个演示画像、重置。**17 个功能检查和总体验收通过**。推荐三次重算为 **8.88 / 8.56 / 9.45 ms**。最终 APK 从空数据开始，通过一次完整 `python3 scripts/android_e2e.py all` 执行；实际操作、截图及 APK 摘要见 [android_e2e.json](validation/android_e2e.json) 和 [主审记录](validation/review.md)。
+Pixel 6 / Android 15 / arm64 模拟器在飞行模式下执行八组原生验收：首次引导、搜索与详情、空搜索、画像/λ与重启恢复、首页反馈与无效深链、评分/收藏删除、三个演示画像、重置。**17 个功能检查和总体验收通过**。本轮录屏时三次手动重算为 **8.22 / 8.37 / 7.35 ms**。最终 APK 从空数据开始，通过一次完整 `python3 scripts/android_e2e.py all` 执行；实际操作、截图及 APK 摘要见 [android_e2e.json](validation/android_e2e.json) 和 [主审记录](validation/review.md)。
 
 两轮独立审阅的已证实问题均已关闭，见 [初始副审](validation/codex_review.md) 与 [修复后复核](validation/review_followup.md)。两波图标/插图、Pretendard 三字重和两份 README 均已接入。原始来源图片可包含海报、宣传图或场景照片，资源校验检查解码/尺寸/ID，不等同于逐片海报内容鉴定。
 
